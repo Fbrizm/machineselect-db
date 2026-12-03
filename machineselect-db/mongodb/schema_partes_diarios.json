@@ -1,0 +1,225 @@
+{
+  "bsonType": "object",
+  "title": "Parte diario de un equipo en obra",
+  "required": [
+    "id_parte_sql",
+    "fecha",
+    "proyecto",
+    "equipo",
+    "operador",
+    "horometro",
+    "horas_trabajadas",
+    "horas_inactivas",
+    "incidencias"
+  ],
+  "properties": {
+    "id_parte_sql": {
+      "bsonType": "int",
+      "minimum": 1
+    },
+    "fecha": {
+      "bsonType": "date"
+    },
+    "proyecto": {
+      "bsonType": "object",
+      "required": [
+        "id_proyecto",
+        "nombre"
+      ],
+      "properties": {
+        "id_proyecto": {
+          "bsonType": "int"
+        },
+        "nombre": {
+          "bsonType": "string"
+        },
+        "empresa": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "equipo": {
+      "bsonType": "object",
+      "required": [
+        "id_maquinaria",
+        "id_modelo",
+        "tipo",
+        "tenencia"
+      ],
+      "properties": {
+        "id_maquinaria": {
+          "bsonType": "int"
+        },
+        "id_modelo": {
+          "bsonType": "string",
+          "pattern": "^[A-Z]{3}-[A-Z0-9]+$"
+        },
+        "modelo": {
+          "bsonType": "string"
+        },
+        "tipo": {
+          "enum": [
+            "EXCAVADORA",
+            "TRACTOR_ORUGAS",
+            "CARGADOR_FRONTAL",
+            "VOLQUETE",
+            "CAMION_MINERO",
+            "MOTONIVELADORA",
+            "RODILLO"
+          ]
+        },
+        "serie": {
+          "bsonType": "string"
+        },
+        "placa": {
+          "bsonType": "string",
+          "pattern": "^[A-Z0-9]{3}-[0-9]{3}$"
+        },
+        "tenencia": {
+          "enum": [
+            "PROPIA",
+            "ALQUILADA"
+          ]
+        },
+        "propietario": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "operador": {
+      "bsonType": "object",
+      "required": [
+        "id_operador",
+        "nombre"
+      ],
+      "properties": {
+        "id_operador": {
+          "bsonType": "int"
+        },
+        "nombre": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "horometro": {
+      "bsonType": "object",
+      "required": [
+        "inicio",
+        "fin"
+      ],
+      "properties": {
+        "inicio": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0
+        },
+        "fin": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "horas_trabajadas": {
+      "bsonType": [
+        "double",
+        "int",
+        "decimal"
+      ],
+      "minimum": 0,
+      "maximum": 24,
+      "description": "Calculado al registrar: fin - inicio"
+    },
+    "horas_inactivas": {
+      "bsonType": [
+        "double",
+        "int",
+        "decimal"
+      ],
+      "minimum": 0,
+      "maximum": 24
+    },
+    "volumen_m3": {
+      "bsonType": [
+        "double",
+        "int",
+        "decimal"
+      ],
+      "minimum": 0
+    },
+    "combustible": {
+      "bsonType": "object",
+      "properties": {
+        "galones": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0,
+          "maximum": 2000
+        },
+        "precio_galon": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "incidencias": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "object",
+        "required": [
+          "tipo",
+          "horas_perdidas"
+        ],
+        "properties": {
+          "tipo": {
+            "enum": [
+              "FALLA_MECANICA",
+              "FALTA_DOCUMENTOS",
+              "CLIMA",
+              "BLOQUEO_VIA",
+              "OTRO"
+            ]
+          },
+          "descripcion": {
+            "bsonType": "string",
+            "maxLength": 500
+          },
+          "horas_perdidas": {
+            "bsonType": [
+              "double",
+              "int",
+              "decimal"
+            ],
+            "minimum": 0,
+            "maximum": 24
+          },
+          "costo_estimado": {
+            "bsonType": [
+              "double",
+              "int",
+              "decimal"
+            ],
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "validado_por": {
+      "bsonType": "string"
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "bsonType": "object",
+  "title": "Resultado de una evaluación de maquinaria",
+  "required": [
+    "id_evaluacion_sql",
+    "fecha",
+    "estado",
+    "proyecto",
+    "actividad",
+    "criterios",
+    "ranking_top",
+    "modelo_seleccionado"
+  ],
+  "properties": {
+    "id_evaluacion_sql": {
+      "bsonType": "int",
+      "minimum": 1
+    },
+    "fecha": {
+      "bsonType": "date"
+    },
+    "estado": {
+      "enum": [
+        "BORRADOR",
+        "COMPLETADA",
+        "APROBADA"
+      ]
+    },
+    "proyecto": {
+      "bsonType": "object",
+      "required": [
+        "id_proyecto",
+        "nombre"
+      ],
+      "properties": {
+        "id_proyecto": {
+          "bsonType": "int"
+        },
+        "nombre": {
+          "bsonType": "string"
+        },
+        "empresa": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "actividad": {
+      "bsonType": "object",
+      "required": [
+        "nombre",
+        "tipo",
+        "terreno",
+        "volumen_m3"
+      ],
+      "properties": {
+        "nombre": {
+          "bsonType": "string"
+        },
+        "tipo": {
+          "bsonType": "string"
+        },
+        "terreno": {
+          "enum": [
+            "ROCA_FRAGMENTADA",
+            "ROCA_SUELTA",
+            "MATERIAL_GRANULAR",
+            "ARCILLA",
+            "TIERRA_COMUN"
+          ]
+        },
+        "volumen_m3": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 1
+        },
+        "altitud_msnm": {
+          "bsonType": "int"
+        },
+        "distancia_acarreo_km": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "tipo_maquinaria": {
+      "enum": [
+        "EXCAVADORA",
+        "TRACTOR_ORUGAS",
+        "CARGADOR_FRONTAL",
+        "VOLQUETE",
+        "CAMION_MINERO",
+        "MOTONIVELADORA",
+        "RODILLO"
+      ]
+    },
+    "criterios": {
+      "bsonType": "array",
+      "minItems": 1,
+      "items": {
+        "bsonType": "object",
+        "required": [
+          "nombre",
+          "peso",
+          "sentido"
+        ],
+        "properties": {
+          "nombre": {
+            "bsonType": "string"
+          },
+          "peso": {
+            "bsonType": [
+              "double",
+              "int",
+              "decimal"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          },
+          "sentido": {
+            "enum": [
+              "MAX",
+              "MIN"
+            ]
+          }
+        }
+      }
+    },
+    "ranking_top": {
+      "bsonType": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "description": "Patrón subconjunto: solo los 3 primeros puestos",
+      "items": {
+        "bsonType": "object",
+        "required": [
+          "posicion",
+          "id_modelo",
+          "puntaje"
+        ],
+        "properties": {
+          "posicion": {
+            "bsonType": "int",
+            "minimum": 1
+          },
+          "id_modelo": {
+            "bsonType": "string"
+          },
+          "modelo": {
+            "bsonType": "string"
+          },
+          "puntaje": {
+            "bsonType": [
+              "double",
+              "int",
+              "decimal"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          },
+          "productividad_m3_h": {
+            "bsonType": [
+              "double",
+              "int",
+              "decimal"
+            ],
+            "minimum": 0
+          },
+          "costo_hora": {
+            "bsonType": [
+              "double",
+              "int",
+              "decimal"
+            ],
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "total_modelos_evaluados": {
+      "bsonType": "int",
+      "minimum": 1
+    },
+    "modelo_seleccionado": {
+      "bsonType": "string"
+    },
+    "realizado_por": {
+      "bsonType": "string"
+    }
+  }
+}

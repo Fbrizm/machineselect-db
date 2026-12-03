@@ -1,0 +1,6668 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 3200,
+    "height": 3500,
+    "scrollTop": 0,
+    "scrollLeft": 0,
+    "zoomLevel": 1,
+    "show": 484,
+    "database": 2,
+    "databaseName": "machineselect",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 1,
+    "columnNameCase": 1,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "ROF3KtgKZBBK5hTL1Tv3x",
+      "H0glwl5WASYGzwCDQGWn8",
+      "PMjZ3qnJ0tj_675eCMZts",
+      "DHwdYiyZc7RPrjputYpU4",
+      "dS0ifxrlAum7zFXTQDu7F",
+      "_WHobE2afeZsc42AYBUJ6",
+      "hA7hA1CHXL7dcw4e7B3Zq",
+      "Cx6K9KRSC-8hz86LW0Cce",
+      "gD5qLmLMr4KNm3JXdoaGe",
+      "jkyKYKr9bHMgBt7C9dFKG",
+      "TyIpRUh_xFNy97ANh98hU",
+      "0FGOYYlU1leXoSdo5XR7u",
+      "EuxXgGyeSPCfETINlkTk7",
+      "_pCr0wVTZ82BvKAqk7Whg",
+      "NezpM2tjcPbTZbTMlJZ-5",
+      "NkDFO412EiWQbH0gyOFbF",
+      "iI23wDNs5sDixb3EXtEoh",
+      "atPBgbqxK28B5ZVPTqomj",
+      "-kcIJDTmLx20TLoOmSC7g",
+      "dJcUE1fH79sI9j6aTxVD6",
+      "HxT1OmlhxZBeTbceDPEOr",
+      "ROT9adjwvmGws6cVWVPlx",
+      "Jt_u7QjAJzruH-japrJ1z",
+      "nJILro8KQjXvKeMgTs91Z",
+      "uLQA7-pXkd7PKkihdSmOk",
+      "Xw8-Lz7ZtbZwXeSKEhmAi",
+      "6oY6RRJOpZrKjr5zBCoVE",
+      "EzmrynPHUcpcS96Ii8_T4",
+      "2ryFlwRlOEVHzc0X0AWIR",
+      "3lA-efb5-URj5RG54TlUm"
+    ],
+    "relationshipIds": [
+      "h4gUbNh0t0OHw6HkftyL9",
+      "8GyBNlVk-vsqeCjzKu5Kc",
+      "GIpSaCeFiW2zNLHlUtQtk",
+      "UasmtALBNiFrIaAqTS590",
+      "RVZdtAcaACGNVmv5B8HrC",
+      "Ox6BhwG21O9b5TYnJaEIF",
+      "Plj0rjuIPl4gUhFUYy-_z",
+      "osMzhyPz-ebCGh_Ov2hw_",
+      "WAkn0x0vIrtox6Hg30aVh",
+      "d5ZW-TpnO0xInZSIV74NT",
+      "y-BEaXF9rEzGr-JdbJDRg",
+      "cxB9xYTAg1JjuY2stfMAF",
+      "rTI6_TRRzjnVatAnkNjEw",
+      "36ME-74babNP6BAlWMolt",
+      "8QNxmfFK2u7iuRu7wVQ0o",
+      "hBaBLnKjtW8BLs9RWZHoW",
+      "PXRjL7MVTvn06OJCdDUCm",
+      "QTSVrW5VRGStmKp9sXZw8",
+      "Tu-HRp1ptZE0sTmG7S5kS",
+      "Wpes2YJtP7Fwb7LEvTw3R",
+      "pB37WjNi47tr1FZkH2C4T",
+      "MWhsDAtnxmZX7znfNXXkZ",
+      "EqWbxTap2GyyPvfNZoeva",
+      "de07-sCAnCRS2c_W5Wuso",
+      "fAD-TNFxMcJjIoGF8RWJM",
+      "N-5qzNwHnmyhxp1xmpZ-j",
+      "b1obI3bQR1u5nsbXGfozQ",
+      "wO-MuImSRQ60Dzk92loix",
+      "6HGQSOX1Bi6SzDVKUAWLy",
+      "ODkwf47ozhPmyxcKDWUVh",
+      "MnP9k02-kkPciTiLfzn-C",
+      "h8yn0vbYvt_0m50bweKx4",
+      "THwrqhAyvojBaqPJfGgcS",
+      "Ii9NwcJx0y5YjrnW_IlHr",
+      "9q6TR5qez9WoqBj2a0L1X",
+      "379aVwft2RYLt1zS70D7J",
+      "lBtxUtIb5sgxPrqwjgTYD",
+      "kJBe9GtFl_azKwsYR_PkR",
+      "fHOJMaidDn87XG3-q-xbM",
+      "HZE_SFj9H1eVH4LA_-tuy",
+      "pGTpAdbEwbcJ-WGk6CZ0T"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "ROF3KtgKZBBK5hTL1Tv3x": {
+        "id": "ROF3KtgKZBBK5hTL1Tv3x",
+        "name": "departamento",
+        "comment": "Representa los departamentos del Perú donde se ubican las empresas y los proyectos.",
+        "columnIds": [
+          "kKMyre1vuIxSPNb3yao3W",
+          "nZPjja7_hy72BrXJKZj3q",
+          "xkjrpBysfWEFteRhlN6pv"
+        ],
+        "seqColumnIds": [
+          "kKMyre1vuIxSPNb3yao3W",
+          "nZPjja7_hy72BrXJKZj3q",
+          "xkjrpBysfWEFteRhlN6pv"
+        ],
+        "ui": {
+          "x": 100,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 100,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "H0glwl5WASYGzwCDQGWn8": {
+        "id": "H0glwl5WASYGzwCDQGWn8",
+        "name": "provincia",
+        "comment": "Representa las provincias que pertenecen a cada departamento.",
+        "columnIds": [
+          "ULw2hJhhF1HoVgMRMXsJg",
+          "mq3lq1Ys9DE8fYoQmG48W",
+          "wGbZu34prTJqlqRfDyiZD",
+          "wkALaldboBXiwN72NYSi_"
+        ],
+        "seqColumnIds": [
+          "ULw2hJhhF1HoVgMRMXsJg",
+          "mq3lq1Ys9DE8fYoQmG48W",
+          "wGbZu34prTJqlqRfDyiZD",
+          "wkALaldboBXiwN72NYSi_"
+        ],
+        "ui": {
+          "x": 660,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 77,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "PMjZ3qnJ0tj_675eCMZts": {
+        "id": "PMjZ3qnJ0tj_675eCMZts",
+        "name": "distrito",
+        "comment": "Representa los distritos de cada provincia; permite ubicar con precisión empresas y obras.",
+        "columnIds": [
+          "5rodni0aIWied0lmg5wA5",
+          "86viea66tYT9SQQryl7rc",
+          "Mm7RKNMbPCXyDqCZsUgBl",
+          "j2FPLPYs8b5PAitTgTwt0",
+          "foY0MdkDiierw_1nemMFu"
+        ],
+        "seqColumnIds": [
+          "5rodni0aIWied0lmg5wA5",
+          "86viea66tYT9SQQryl7rc",
+          "Mm7RKNMbPCXyDqCZsUgBl",
+          "j2FPLPYs8b5PAitTgTwt0",
+          "foY0MdkDiierw_1nemMFu"
+        ],
+        "ui": {
+          "x": 1220,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 70,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "DHwdYiyZc7RPrjputYpU4": {
+        "id": "DHwdYiyZc7RPrjputYpU4",
+        "name": "tipo_empresa",
+        "comment": "Clasifica a las empresas según el segmento al que pertenecen: constructora, minera, de alquiler de maquinaria o contratista de movimiento de tierras.",
+        "columnIds": [
+          "TeALr_t7A3VpNYD5Lbxgq",
+          "O3791IimelWr8K03bFg5S",
+          "yOCem5sV9sSOM_gZqLOMG"
+        ],
+        "seqColumnIds": [
+          "TeALr_t7A3VpNYD5Lbxgq",
+          "O3791IimelWr8K03bFg5S",
+          "yOCem5sV9sSOM_gZqLOMG"
+        ],
+        "ui": {
+          "x": 1780,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 100,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "dS0ifxrlAum7zFXTQDu7F": {
+        "id": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "empresa",
+        "comment": "Representa a las organizaciones que usan el sistema, ya sea para evaluar maquinaria para sus proyectos o para ofrecer equipos en alquiler.",
+        "columnIds": [
+          "Vses4hV8Kohbvl9gQUPx2",
+          "Vmv8XbIEFWyti93mfsJ4K",
+          "5owR817Sp-XmKZIPlWKTP",
+          "zaLOq2NJhH8HSbPuiTZUB",
+          "2Y0vmThtTi4frtnqgZY-w",
+          "Gxwt13bMsl7qKGwq9M4Ns",
+          "Ix9fORlkfqY9mg6h5vyBV",
+          "2cLKHayB6XYwCwemzPNR6",
+          "wUhzeY1x1-uf1cUqezXLa",
+          "2148IdfA3RUuzdOMCXC2-"
+        ],
+        "seqColumnIds": [
+          "Vses4hV8Kohbvl9gQUPx2",
+          "Vmv8XbIEFWyti93mfsJ4K",
+          "5owR817Sp-XmKZIPlWKTP",
+          "zaLOq2NJhH8HSbPuiTZUB",
+          "2Y0vmThtTi4frtnqgZY-w",
+          "Gxwt13bMsl7qKGwq9M4Ns",
+          "Ix9fORlkfqY9mg6h5vyBV",
+          "2cLKHayB6XYwCwemzPNR6",
+          "wUhzeY1x1-uf1cUqezXLa",
+          "2148IdfA3RUuzdOMCXC2-"
+        ],
+        "ui": {
+          "x": 2340,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 62,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_WHobE2afeZsc42AYBUJ6": {
+        "id": "_WHobE2afeZsc42AYBUJ6",
+        "name": "rol",
+        "comment": "Define los perfiles de acceso de los usuarios dentro del sistema (administrador, jefe de proyecto, supervisor, asesor comercial).",
+        "columnIds": [
+          "BkXLF2cdV7u5t2_j3pXLM",
+          "Ls6xjidfksYFDfaqiHi7J",
+          "5L-kcN94QD9J71ozZScaf"
+        ],
+        "seqColumnIds": [
+          "BkXLF2cdV7u5t2_j3pXLM",
+          "Ls6xjidfksYFDfaqiHi7J",
+          "5L-kcN94QD9J71ozZScaf"
+        ],
+        "ui": {
+          "x": 100,
+          "y": 510,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "hA7hA1CHXL7dcw4e7B3Zq": {
+        "id": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "usuario",
+        "comment": "Representa a las personas que acceden al sistema en representación de una empresa.",
+        "columnIds": [
+          "X2KN8vfeeSg9ozKaYNZg5",
+          "tr0IaIb1SxDfnF4tF2Vbg",
+          "CFe7gqTpMTR9C_hXXnTKx",
+          "CVwqp2lyzFeqJtMOlVxbz",
+          "_ZGgwIF1TZKXMPEK43fWM",
+          "6ws4UZOjkoOZVsU9QIRAL",
+          "GvcA2ShzcyWDXq7TkStU8",
+          "rGPrMBcQUp5cTOK66UVyT",
+          "poFMbASkCjOtc1JRbvV2c",
+          "_Ryasoqb_n8jKOVzAxe1m",
+          "mzsAwLCwuo4DFv3DVhovc",
+          "L4uJ2SfzLDge967P6UQQH"
+        ],
+        "seqColumnIds": [
+          "X2KN8vfeeSg9ozKaYNZg5",
+          "tr0IaIb1SxDfnF4tF2Vbg",
+          "CFe7gqTpMTR9C_hXXnTKx",
+          "CVwqp2lyzFeqJtMOlVxbz",
+          "_ZGgwIF1TZKXMPEK43fWM",
+          "6ws4UZOjkoOZVsU9QIRAL",
+          "GvcA2ShzcyWDXq7TkStU8",
+          "rGPrMBcQUp5cTOK66UVyT",
+          "poFMbASkCjOtc1JRbvV2c",
+          "_Ryasoqb_n8jKOVzAxe1m",
+          "mzsAwLCwuo4DFv3DVhovc",
+          "L4uJ2SfzLDge967P6UQQH"
+        ],
+        "ui": {
+          "x": 660,
+          "y": 510,
+          "zIndex": 2,
+          "widthName": 62,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Cx6K9KRSC-8hz86LW0Cce": {
+        "id": "Cx6K9KRSC-8hz86LW0Cce",
+        "name": "tipo_maquinaria",
+        "comment": "Representa cada clase de equipo pesado, por ejemplo excavadora, tractor de orugas, cargador frontal, volquete, rodillo o motoniveladora.",
+        "columnIds": [
+          "OQ6mABFF9vA8kAnRLnKeu",
+          "1irK0MfiLzNDl_3onKAzU",
+          "hdBq86Ou-8H4MYq3OATx7"
+        ],
+        "seqColumnIds": [
+          "OQ6mABFF9vA8kAnRLnKeu",
+          "1irK0MfiLzNDl_3onKAzU",
+          "hdBq86Ou-8H4MYq3OATx7"
+        ],
+        "ui": {
+          "x": 100,
+          "y": 1170,
+          "zIndex": 2,
+          "widthName": 122,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "gD5qLmLMr4KNm3JXdoaGe": {
+        "id": "gD5qLmLMr4KNm3JXdoaGe",
+        "name": "fabricante",
+        "comment": "Representa a las marcas que fabrican maquinaria pesada, como Caterpillar, Komatsu o Volvo.",
+        "columnIds": [
+          "EZsMORpOAXRPWKE33y8Zw",
+          "3Y_894-fZFlfix3kzJb_2",
+          "ixc6dbo9cDlaVB3QJcTea"
+        ],
+        "seqColumnIds": [
+          "EZsMORpOAXRPWKE33y8Zw",
+          "3Y_894-fZFlfix3kzJb_2",
+          "ixc6dbo9cDlaVB3QJcTea"
+        ],
+        "ui": {
+          "x": 660,
+          "y": 1170,
+          "zIndex": 2,
+          "widthName": 85,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "jkyKYKr9bHMgBt7C9dFKG": {
+        "id": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "modelo_maquinaria",
+        "comment": "Representa la ficha técnica de cada modelo comercial de maquinaria (capacidad, potencia, consumo); es la base para comparar alternativas.",
+        "columnIds": [
+          "Q1zE5ZVWpTrNSBT3GaH5A",
+          "4TySXI-oMu-paJgktyius",
+          "H1Ac-DE-MzQawPQ8SN4m4",
+          "Pvybnsn9sAAa6QHtvELJ3",
+          "C3J27XDCG2LmlZGEONYlg",
+          "YDpDd0ROe71wl7DRL7Xgx",
+          "YxDsOdbK7aZkzThrWfvxL",
+          "HQgbRjky8nM8rvi3NBgjm",
+          "0sKCd8MLblljgDi7PFchq",
+          "he6wkaXwuI0R0cEMnzyZv",
+          "qhT61qtc4xatws8phP9nh",
+          "FyJfm5di4PzJ59FHz5r1p",
+          "Y4OjE2jBMptUsGr7CmY_u"
+        ],
+        "seqColumnIds": [
+          "Q1zE5ZVWpTrNSBT3GaH5A",
+          "4TySXI-oMu-paJgktyius",
+          "H1Ac-DE-MzQawPQ8SN4m4",
+          "Pvybnsn9sAAa6QHtvELJ3",
+          "C3J27XDCG2LmlZGEONYlg",
+          "YDpDd0ROe71wl7DRL7Xgx",
+          "YxDsOdbK7aZkzThrWfvxL",
+          "HQgbRjky8nM8rvi3NBgjm",
+          "0sKCd8MLblljgDi7PFchq",
+          "he6wkaXwuI0R0cEMnzyZv",
+          "qhT61qtc4xatws8phP9nh",
+          "FyJfm5di4PzJ59FHz5r1p",
+          "Y4OjE2jBMptUsGr7CmY_u"
+        ],
+        "ui": {
+          "x": 1220,
+          "y": 1170,
+          "zIndex": 2,
+          "widthName": 137,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791425040431
+        }
+      },
+      "TyIpRUh_xFNy97ANh98hU": {
+        "id": "TyIpRUh_xFNy97ANh98hU",
+        "name": "tipo_terreno",
+        "comment": "Clasifica las condiciones del suelo donde trabajará la maquinaria (roca, arcilla, arena, material suelto).",
+        "columnIds": [
+          "S_EOAGtj73kV-MLxlxKTl",
+          "iTaWmQ4cRjxJWuOCou3lk",
+          "rzQ1X-vdH0qcHvkxYd6BU",
+          "Ovr3HHzflwTm_CUj7B5HZ"
+        ],
+        "seqColumnIds": [
+          "S_EOAGtj73kV-MLxlxKTl",
+          "iTaWmQ4cRjxJWuOCou3lk",
+          "rzQ1X-vdH0qcHvkxYd6BU",
+          "Ovr3HHzflwTm_CUj7B5HZ"
+        ],
+        "ui": {
+          "x": 1780,
+          "y": 1170,
+          "zIndex": 2,
+          "widthName": 100,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "0FGOYYlU1leXoSdo5XR7u": {
+        "id": "0FGOYYlU1leXoSdo5XR7u",
+        "name": "modelo_terreno",
+        "comment": "Entidad asociativa que indica el rendimiento de cada modelo de maquinaria en cada tipo de terreno.",
+        "columnIds": [
+          "SwfQ_nnMSH8v6r_2_ryVY",
+          "tEI-x_FKF1sN3-deaDUef",
+          "b4TmC8uMNBG26QQn1Up3_",
+          "TBENQczvoEYJWDo3COU0G"
+        ],
+        "seqColumnIds": [
+          "SwfQ_nnMSH8v6r_2_ryVY",
+          "tEI-x_FKF1sN3-deaDUef",
+          "b4TmC8uMNBG26QQn1Up3_",
+          "TBENQczvoEYJWDo3COU0G"
+        ],
+        "ui": {
+          "x": 2340,
+          "y": 1170,
+          "zIndex": 2,
+          "widthName": 115,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "EuxXgGyeSPCfETINlkTk7": {
+        "id": "EuxXgGyeSPCfETINlkTk7",
+        "name": "tipo_proyecto",
+        "comment": "Clasifica los proyectos según su naturaleza: carretera, edificación, minería a tajo abierto, saneamiento o movimiento de tierras.",
+        "columnIds": [
+          "_olEREITiQgAKoJoq6JYO",
+          "VgXyusQ7Wyvs3SUidP_om",
+          "lgLUECFQoak_1vX_vqk7_"
+        ],
+        "seqColumnIds": [
+          "_olEREITiQgAKoJoq6JYO",
+          "VgXyusQ7Wyvs3SUidP_om",
+          "lgLUECFQoak_1vX_vqk7_"
+        ],
+        "ui": {
+          "x": 1220,
+          "y": 510,
+          "zIndex": 2,
+          "widthName": 107,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_pCr0wVTZ82BvKAqk7Whg": {
+        "id": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "proyecto",
+        "comment": "Representa una obra u operación de una empresa para la cual se necesita seleccionar maquinaria.",
+        "columnIds": [
+          "OkN3jnAK58XxbdkghF2-e",
+          "Q4ya6gg1h3EHcm6xmyJPP",
+          "2QMKHlrp-iyLNRC1A6jA7",
+          "HuDY-sc-___nIOE5HfDi7",
+          "2OnwWTQ0dvs2P_UsdbKBT",
+          "KoA7juBHFcOkiMSRzW6Xc",
+          "rJ3WYloovPcrfO4zMZPYU",
+          "UiRz1ZpjXGGYm7AKi4XjU",
+          "fgT--W9AZbcePqpELfBEY",
+          "lZ0XIQJFPiUcHXZjBwXbg",
+          "9ucAUsdMlHUvTCQCyEZDz",
+          "-TddJ8HyS5SUkCnD8zRA9",
+          "a9SkpXz9w3QlY7Zkuvqdt",
+          "7s8Stqcbnr3yBdGBLEPH1",
+          "smxehHUkkjlj4gvMUfCem"
+        ],
+        "seqColumnIds": [
+          "OkN3jnAK58XxbdkghF2-e",
+          "Q4ya6gg1h3EHcm6xmyJPP",
+          "2QMKHlrp-iyLNRC1A6jA7",
+          "HuDY-sc-___nIOE5HfDi7",
+          "2OnwWTQ0dvs2P_UsdbKBT",
+          "KoA7juBHFcOkiMSRzW6Xc",
+          "rJ3WYloovPcrfO4zMZPYU",
+          "UiRz1ZpjXGGYm7AKi4XjU",
+          "fgT--W9AZbcePqpELfBEY",
+          "lZ0XIQJFPiUcHXZjBwXbg",
+          "9ucAUsdMlHUvTCQCyEZDz",
+          "-TddJ8HyS5SUkCnD8zRA9",
+          "a9SkpXz9w3QlY7Zkuvqdt",
+          "7s8Stqcbnr3yBdGBLEPH1",
+          "smxehHUkkjlj4gvMUfCem"
+        ],
+        "ui": {
+          "x": 1780,
+          "y": 510,
+          "zIndex": 2,
+          "widthName": 70,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791425040431
+        }
+      },
+      "NezpM2tjcPbTZbTMlJZ-5": {
+        "id": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "actividad_proyecto",
+        "comment": "Representa cada frente de trabajo de un proyecto con sus condiciones técnicas; es el insumo principal para evaluar la maquinaria.",
+        "columnIds": [
+          "UcwhZEPYz-USqcvepC34d",
+          "_Ej0X64tOUsuai-iK-RoG",
+          "DR4E1zd00QtOFlvL69asg",
+          "0T7eJYVkCoY8N_v6i9kBG",
+          "CtjfIZ4SOcMz9CPVNPkNa",
+          "wz9t2aW4_bGmezYvU-tUh",
+          "YYZYn9ZhyiA4uoRgnatmU",
+          "djAWtGSU8po_799NksnRH",
+          "tSqujJDsx6T4qyMIgGDbE",
+          "2T2wwXLEbof2fC9s_Zl_U",
+          "8fAQ3nU-LZCgq2gIzmKr7",
+          "V_VEspVbAahv44OQcfNWh",
+          "QdGEFVB_TDA-onosdBGti"
+        ],
+        "seqColumnIds": [
+          "UcwhZEPYz-USqcvepC34d",
+          "_Ej0X64tOUsuai-iK-RoG",
+          "DR4E1zd00QtOFlvL69asg",
+          "0T7eJYVkCoY8N_v6i9kBG",
+          "CtjfIZ4SOcMz9CPVNPkNa",
+          "wz9t2aW4_bGmezYvU-tUh",
+          "YYZYn9ZhyiA4uoRgnatmU",
+          "djAWtGSU8po_799NksnRH",
+          "tSqujJDsx6T4qyMIgGDbE",
+          "2T2wwXLEbof2fC9s_Zl_U",
+          "8fAQ3nU-LZCgq2gIzmKr7",
+          "V_VEspVbAahv44OQcfNWh",
+          "QdGEFVB_TDA-onosdBGti"
+        ],
+        "ui": {
+          "x": 2340,
+          "y": 510,
+          "zIndex": 2,
+          "widthName": 145,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791425040431
+        }
+      },
+      "NkDFO412EiWQbH0gyOFbF": {
+        "id": "NkDFO412EiWQbH0gyOFbF",
+        "name": "criterio_evaluacion",
+        "comment": "Define los criterios con que se comparan los modelos de maquinaria (productividad, costo por hora, consumo, disponibilidad).",
+        "columnIds": [
+          "kfNpaXoOLcmRSm9Nj7mId",
+          "kVug0Si07Y6FCQSixluxl",
+          "EObWfvKnbJriAv1snBHnr",
+          "FNur13Fky91LsfoWKYtIA",
+          "bLySmJUiMoDRH5iHNOyBd"
+        ],
+        "seqColumnIds": [
+          "kfNpaXoOLcmRSm9Nj7mId",
+          "kVug0Si07Y6FCQSixluxl",
+          "EObWfvKnbJriAv1snBHnr",
+          "FNur13Fky91LsfoWKYtIA",
+          "bLySmJUiMoDRH5iHNOyBd"
+        ],
+        "ui": {
+          "x": 100,
+          "y": 1658,
+          "zIndex": 2,
+          "widthName": 152,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "iI23wDNs5sDixb3EXtEoh": {
+        "id": "iI23wDNs5sDixb3EXtEoh",
+        "name": "evaluacion",
+        "comment": "Representa cada solicitud de comparación de maquinaria que realiza un usuario para una actividad de su proyecto.",
+        "columnIds": [
+          "UpVLcCewEkDSQO6jRxxJC",
+          "CPhwMAb21vLYvIFSeFE0D",
+          "4KFxZM-BDbhD7_V3O2_mx",
+          "sqB5h_1lAoaYhxTQwWtN3",
+          "FShnm-Tsk6prJ-Hg7-r6H",
+          "sqCvxZppQp9c0oX_bkL7I"
+        ],
+        "seqColumnIds": [
+          "UpVLcCewEkDSQO6jRxxJC",
+          "CPhwMAb21vLYvIFSeFE0D",
+          "4KFxZM-BDbhD7_V3O2_mx",
+          "sqB5h_1lAoaYhxTQwWtN3",
+          "FShnm-Tsk6prJ-Hg7-r6H",
+          "sqCvxZppQp9c0oX_bkL7I"
+        ],
+        "ui": {
+          "x": 660,
+          "y": 1658,
+          "zIndex": 2,
+          "widthName": 85,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "atPBgbqxK28B5ZVPTqomj": {
+        "id": "atPBgbqxK28B5ZVPTqomj",
+        "name": "evaluacion_criterio",
+        "comment": "Entidad asociativa que guarda el peso que el usuario asigna a cada criterio dentro de una evaluación.",
+        "columnIds": [
+          "mP8Iw8OJn0d45JrEPqNlu",
+          "bRAoS_L6t1Q0OtxnDlkeG",
+          "xStSZvYRY2brpuamQXmQW"
+        ],
+        "seqColumnIds": [
+          "mP8Iw8OJn0d45JrEPqNlu",
+          "bRAoS_L6t1Q0OtxnDlkeG",
+          "xStSZvYRY2brpuamQXmQW"
+        ],
+        "ui": {
+          "x": 1220,
+          "y": 1658,
+          "zIndex": 2,
+          "widthName": 152,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "-kcIJDTmLx20TLoOmSC7g": {
+        "id": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "resultado_evaluacion",
+        "comment": "Registra cada modelo de maquinaria considerado en una evaluación con su puntaje y posición en el ranking.",
+        "columnIds": [
+          "-jeBscoAanMYnVCr-936C",
+          "GGfsrM4qJ2qCD9uGPDc7X",
+          "JexCoNY-g4bCYfvEBSCBh",
+          "V-94gd-tfgTAqEyEjONEo",
+          "1j_vYatWsfN-PFeKR2w9e",
+          "WAWfHb8eCyn2rSTbRlhUa",
+          "V_rIM9ccFap6jURrY4abj",
+          "XZPd8KCiNCs3epgbGbW-k"
+        ],
+        "seqColumnIds": [
+          "-jeBscoAanMYnVCr-936C",
+          "GGfsrM4qJ2qCD9uGPDc7X",
+          "JexCoNY-g4bCYfvEBSCBh",
+          "V-94gd-tfgTAqEyEjONEo",
+          "1j_vYatWsfN-PFeKR2w9e",
+          "WAWfHb8eCyn2rSTbRlhUa",
+          "V_rIM9ccFap6jURrY4abj",
+          "XZPd8KCiNCs3epgbGbW-k"
+        ],
+        "ui": {
+          "x": 1780,
+          "y": 1658,
+          "zIndex": 2,
+          "widthName": 160,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "dJcUE1fH79sI9j6aTxVD6": {
+        "id": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "maquinaria",
+        "comment": "Representa cada unidad física de maquinaria que pertenece a una empresa, propia o disponible para alquiler.",
+        "columnIds": [
+          "xvQOzCr6SfSgxVkHaPUTW",
+          "Qf3Mz6cady745dYtepx-o",
+          "_clz-PPa5-EjhKuMHWiRe",
+          "5_YN-ehmtG8l9x7aEUN0z",
+          "p6Ixuwgg8PMBzPOqxbVEF",
+          "8UEBXXxxY-ONsTcK-S-0M",
+          "EyCNm3daHHtgWYSu2wxn1",
+          "pe9Gwcivnrofaco9hh2md",
+          "xHpz8LwEG3-EAj8kZ69Lx",
+          "WfJq-zeOt8cZ9Go6pCOp3"
+        ],
+        "seqColumnIds": [
+          "xvQOzCr6SfSgxVkHaPUTW",
+          "Qf3Mz6cady745dYtepx-o",
+          "_clz-PPa5-EjhKuMHWiRe",
+          "5_YN-ehmtG8l9x7aEUN0z",
+          "p6Ixuwgg8PMBzPOqxbVEF",
+          "8UEBXXxxY-ONsTcK-S-0M",
+          "EyCNm3daHHtgWYSu2wxn1",
+          "pe9Gwcivnrofaco9hh2md",
+          "xHpz8LwEG3-EAj8kZ69Lx",
+          "WfJq-zeOt8cZ9Go6pCOp3"
+        ],
+        "ui": {
+          "x": 100,
+          "y": 2136,
+          "zIndex": 2,
+          "widthName": 85,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "HxT1OmlhxZBeTbceDPEOr": {
+        "id": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "tarifa_alquiler",
+        "comment": "Registra los precios de alquiler de cada unidad según la modalidad y su periodo de vigencia.",
+        "columnIds": [
+          "vyKuyfU_qqhtRnFFQx-QD",
+          "hoWGJ1QxLEaanDDfmuFWj",
+          "OyqRpTL5O2lZiRkuFNJME",
+          "yX8fDi8XqtI4mqAnONrcX",
+          "jG_wipuFpd2K9OXlCL0Y1",
+          "bjzV7pdFfeFmUllEkZ8ho",
+          "nCpczN2XjKJPiCWI0_r4r",
+          "tDr5hclPpi3UOJJrVrNhz"
+        ],
+        "seqColumnIds": [
+          "vyKuyfU_qqhtRnFFQx-QD",
+          "hoWGJ1QxLEaanDDfmuFWj",
+          "OyqRpTL5O2lZiRkuFNJME",
+          "yX8fDi8XqtI4mqAnONrcX",
+          "jG_wipuFpd2K9OXlCL0Y1",
+          "bjzV7pdFfeFmUllEkZ8ho",
+          "nCpczN2XjKJPiCWI0_r4r",
+          "tDr5hclPpi3UOJJrVrNhz"
+        ],
+        "ui": {
+          "x": 660,
+          "y": 2136,
+          "zIndex": 2,
+          "widthName": 122,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "ROT9adjwvmGws6cVWVPlx": {
+        "id": "ROT9adjwvmGws6cVWVPlx",
+        "name": "mantenimiento",
+        "comment": "Registra las intervenciones de mantenimiento realizadas a cada unidad de maquinaria.",
+        "columnIds": [
+          "uDN7mQyhrFTcJW21W9OAk",
+          "KVgaFVZngThEwM3Olidmb",
+          "NhNQw0hvLnB8XSP39as_g",
+          "1Hedcm4pMbXDuCL1mHoOs",
+          "GNu2vzwnff4fA-IicR4RA",
+          "Cu3ZR1zTOlUcR64cXQLio",
+          "DnkHIfxIq2HZt-PlJhx2j",
+          "A0zjjk1TjNAVfWY2CaCYL",
+          "7HdytFqbfjuqDjbkk0LnP"
+        ],
+        "seqColumnIds": [
+          "uDN7mQyhrFTcJW21W9OAk",
+          "KVgaFVZngThEwM3Olidmb",
+          "NhNQw0hvLnB8XSP39as_g",
+          "1Hedcm4pMbXDuCL1mHoOs",
+          "GNu2vzwnff4fA-IicR4RA",
+          "Cu3ZR1zTOlUcR64cXQLio",
+          "DnkHIfxIq2HZt-PlJhx2j",
+          "A0zjjk1TjNAVfWY2CaCYL",
+          "7HdytFqbfjuqDjbkk0LnP"
+        ],
+        "ui": {
+          "x": 1220,
+          "y": 2136,
+          "zIndex": 2,
+          "widthName": 107,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791425040431
+        }
+      },
+      "Jt_u7QjAJzruH-japrJ1z": {
+        "id": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "operador",
+        "comment": "Representa a los operadores de maquinaria que trabajan para una empresa.",
+        "columnIds": [
+          "iAUtnWRTqkNsu-LQ0sqQv",
+          "0NwOZQA9692tUiaLQW5n8",
+          "Qx6V4kgD1K-jFDcsNTaGi",
+          "tUkzfFXhgcYlw1-wooKZT",
+          "vA7oXkyW_jcbPzlDd5Ug6",
+          "1XhPegFZYrBKQCF04UAyk",
+          "-QMobfcF_a3UQx5UMud3k",
+          "cQJsin3nZ4rZM19u8Xl9Z",
+          "IclHkCiHp6bR1IqfEouHg",
+          "W7AIimMGUkfcCAIHkeV1I",
+          "kI4bE7-AGdL_IwPm_ehD3"
+        ],
+        "seqColumnIds": [
+          "iAUtnWRTqkNsu-LQ0sqQv",
+          "0NwOZQA9692tUiaLQW5n8",
+          "Qx6V4kgD1K-jFDcsNTaGi",
+          "tUkzfFXhgcYlw1-wooKZT",
+          "vA7oXkyW_jcbPzlDd5Ug6",
+          "1XhPegFZYrBKQCF04UAyk",
+          "-QMobfcF_a3UQx5UMud3k",
+          "cQJsin3nZ4rZM19u8Xl9Z",
+          "IclHkCiHp6bR1IqfEouHg",
+          "W7AIimMGUkfcCAIHkeV1I",
+          "kI4bE7-AGdL_IwPm_ehD3"
+        ],
+        "ui": {
+          "x": 2340,
+          "y": 2136,
+          "zIndex": 2,
+          "widthName": 70,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791425040431
+        }
+      },
+      "nJILro8KQjXvKeMgTs91Z": {
+        "id": "nJILro8KQjXvKeMgTs91Z",
+        "name": "cotizacion",
+        "comment": "Registra las solicitudes de precio que una empresa hace a una empresa de alquiler para un proyecto.",
+        "columnIds": [
+          "Lj2bfFbH0xp8BymZnax3P",
+          "zBAYmZ31rz_MG66LJ-mE2",
+          "yhtRBtvuebwGtJGCmq9bo",
+          "wDF7JpLiWYkI03vJRJgMe",
+          "QqHMGXdajDEg1X5Or7Spv",
+          "r5AS8Fr7vz3Xz9gYTZdMs",
+          "xzNNAL5wIScGebcy8F5n3",
+          "-YNBDRzrZSgqbjG3uhkWK",
+          "FLf6xuI5aHUQPFeNBTxaQ",
+          "Wk8JzFalHlsZfYcMMDktX",
+          "-HqYmSX5CKeZIAAO-EWUw"
+        ],
+        "seqColumnIds": [
+          "Lj2bfFbH0xp8BymZnax3P",
+          "zBAYmZ31rz_MG66LJ-mE2",
+          "yhtRBtvuebwGtJGCmq9bo",
+          "wDF7JpLiWYkI03vJRJgMe",
+          "QqHMGXdajDEg1X5Or7Spv",
+          "r5AS8Fr7vz3Xz9gYTZdMs",
+          "xzNNAL5wIScGebcy8F5n3",
+          "-YNBDRzrZSgqbjG3uhkWK",
+          "FLf6xuI5aHUQPFeNBTxaQ",
+          "Wk8JzFalHlsZfYcMMDktX",
+          "-HqYmSX5CKeZIAAO-EWUw"
+        ],
+        "ui": {
+          "x": 100,
+          "y": 2546,
+          "zIndex": 2,
+          "widthName": 85,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791425040431
+        }
+      },
+      "uLQA7-pXkd7PKkihdSmOk": {
+        "id": "uLQA7-pXkd7PKkihdSmOk",
+        "name": "detalle_cotizacion",
+        "comment": "Detalla cada unidad de maquinaria incluida en una cotización con su tarifa y cantidad.",
+        "columnIds": [
+          "c1jNMOKJyi1yllDLSrCDe",
+          "Og6_RT7FGC7BVr1eo81tv",
+          "051EB2cPxSZkv4-ZD1Vlr",
+          "vODOyJlEYuO25gkdDa935",
+          "P-tKsf2rcDkdfrUnW5gcF",
+          "_Ha6ili8GjHEAD6-Wj9Kf"
+        ],
+        "seqColumnIds": [
+          "c1jNMOKJyi1yllDLSrCDe",
+          "Og6_RT7FGC7BVr1eo81tv",
+          "051EB2cPxSZkv4-ZD1Vlr",
+          "vODOyJlEYuO25gkdDa935",
+          "P-tKsf2rcDkdfrUnW5gcF",
+          "_Ha6ili8GjHEAD6-Wj9Kf"
+        ],
+        "ui": {
+          "x": 660,
+          "y": 2546,
+          "zIndex": 2,
+          "widthName": 145,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791425040431
+        }
+      },
+      "Xw8-Lz7ZtbZwXeSKEhmAi": {
+        "id": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "asignacion_maquinaria",
+        "comment": "Registra qué unidad y qué operador trabajan en un proyecto durante un periodo, sea equipo propio o alquilado.",
+        "columnIds": [
+          "qFQyqVhgXqMTURhpSpuQ7",
+          "45BBnqtnLVJoegn-KId8d",
+          "oHNSCKDc-QWSt6MjQxE8x",
+          "xE-VzKwSA_zpILtX5hk65",
+          "QztW6A8oW9t65HvpxeNHV",
+          "dkk-XR1G5dMVyPZ0u_9j_",
+          "OF7mz-18d22MjFCSIo8OE",
+          "440omxTNIbyEsxFx7cl8K"
+        ],
+        "seqColumnIds": [
+          "qFQyqVhgXqMTURhpSpuQ7",
+          "45BBnqtnLVJoegn-KId8d",
+          "oHNSCKDc-QWSt6MjQxE8x",
+          "xE-VzKwSA_zpILtX5hk65",
+          "QztW6A8oW9t65HvpxeNHV",
+          "dkk-XR1G5dMVyPZ0u_9j_",
+          "OF7mz-18d22MjFCSIo8OE",
+          "440omxTNIbyEsxFx7cl8K"
+        ],
+        "ui": {
+          "x": 1220,
+          "y": 2546,
+          "zIndex": 2,
+          "widthName": 167,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "6oY6RRJOpZrKjr5zBCoVE": {
+        "id": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "parte_diario",
+        "comment": "Registra el trabajo diario de cada equipo asignado: horómetro, horas inactivas, volumen movido y combustible cargado.",
+        "columnIds": [
+          "R82UKfuwNiFMaoYH11ex0",
+          "EKICqTXiJqihwzgl8sSiE",
+          "t9EVerOBqg7JfTiFiR56H",
+          "A7WMLefdDa6QGKOuIxn8d",
+          "jwUX28PGs3HFDgN_VGzly",
+          "mlJgYzhQy9JI3mtAdhFtD",
+          "_X4yb5mF1HBYm89cuv_yl",
+          "LrO5nFvbDBZ0z4QRg21BR",
+          "TzAeKOmXRrvftva9AW7hi",
+          "pTgadDZFlRJmCGmUXiAPy",
+          "Ir3Megv6u9hhuiMSar5Id"
+        ],
+        "seqColumnIds": [
+          "R82UKfuwNiFMaoYH11ex0",
+          "EKICqTXiJqihwzgl8sSiE",
+          "t9EVerOBqg7JfTiFiR56H",
+          "A7WMLefdDa6QGKOuIxn8d",
+          "jwUX28PGs3HFDgN_VGzly",
+          "mlJgYzhQy9JI3mtAdhFtD",
+          "_X4yb5mF1HBYm89cuv_yl",
+          "LrO5nFvbDBZ0z4QRg21BR",
+          "TzAeKOmXRrvftva9AW7hi",
+          "pTgadDZFlRJmCGmUXiAPy",
+          "Ir3Megv6u9hhuiMSar5Id"
+        ],
+        "ui": {
+          "x": 1780,
+          "y": 2546,
+          "zIndex": 2,
+          "widthName": 100,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "EzmrynPHUcpcS96Ii8_T4": {
+        "id": "EzmrynPHUcpcS96Ii8_T4",
+        "name": "incidencia",
+        "comment": "Registra los eventos ocurridos durante una jornada que generan tiempos muertos o sobrecostos.",
+        "columnIds": [
+          "rZw6thdcQj7ftqP0UyNQO",
+          "c2x1eBQ_kbeSILVOy8YOb",
+          "FaQfDPrAJ71fTquWoGsbe",
+          "TPmayPCJg2YI89o1ztffE",
+          "qtVYQccu_u1dZww9khIL6",
+          "W5Fq7XSMLJiim6DqjYYVI"
+        ],
+        "seqColumnIds": [
+          "rZw6thdcQj7ftqP0UyNQO",
+          "c2x1eBQ_kbeSILVOy8YOb",
+          "FaQfDPrAJ71fTquWoGsbe",
+          "TPmayPCJg2YI89o1ztffE",
+          "qtVYQccu_u1dZww9khIL6",
+          "W5Fq7XSMLJiim6DqjYYVI"
+        ],
+        "ui": {
+          "x": 2340,
+          "y": 2546,
+          "zIndex": 2,
+          "widthName": 85,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "2ryFlwRlOEVHzc0X0AWIR": {
+        "id": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "documento_maquinaria",
+        "comment": "Registra los documentos de cada unidad (SOAT, certificado de inspección, tarjeta de propiedad) con su fecha de vencimiento.",
+        "columnIds": [
+          "h-JUqBlIFXZ53Ncqe28_a",
+          "jY75FnCttn6kfaqDeMqG3",
+          "KXgzg2sye9b2Rann76dEy",
+          "hcy-1kGD2VD-eR1UYzaLi",
+          "A-zNyD7CHLn-xC_1hsYgB",
+          "ds1ghxY5OokvQyx7eNWVQ",
+          "4vnakJkS1pAWTN3lg8zV5"
+        ],
+        "seqColumnIds": [
+          "h-JUqBlIFXZ53Ncqe28_a",
+          "jY75FnCttn6kfaqDeMqG3",
+          "KXgzg2sye9b2Rann76dEy",
+          "hcy-1kGD2VD-eR1UYzaLi",
+          "A-zNyD7CHLn-xC_1hsYgB",
+          "ds1ghxY5OokvQyx7eNWVQ",
+          "4vnakJkS1pAWTN3lg8zV5"
+        ],
+        "ui": {
+          "x": 1780,
+          "y": 2136,
+          "zIndex": 2,
+          "widthName": 160,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "3lA-efb5-URj5RG54TlUm": {
+        "id": "3lA-efb5-URj5RG54TlUm",
+        "name": "historial_tarifa",
+        "comment": "Historial de cambios de precio de las tarifas de alquiler (lo llena un trigger).",
+        "columnIds": [
+          "4vfKijidjNqRcjqZRR0dN",
+          "AcgUrox4WebNIbGlrdGMT",
+          "U6ueWXVKvlJOX9gx1z_Z8",
+          "nqsPm54xIX2cXGioo-0gh",
+          "xFtFLs3pnVIK_o6josq4j",
+          "WJBZfnWT3M4APpaEOKG_V"
+        ],
+        "seqColumnIds": [
+          "4vfKijidjNqRcjqZRR0dN",
+          "AcgUrox4WebNIbGlrdGMT",
+          "U6ueWXVKvlJOX9gx1z_Z8",
+          "nqsPm54xIX2cXGioo-0gh",
+          "xFtFLs3pnVIK_o6josq4j",
+          "WJBZfnWT3M4APpaEOKG_V"
+        ],
+        "ui": {
+          "x": 660,
+          "y": 3000,
+          "zIndex": 2,
+          "widthName": 100,
+          "widthComment": 60,
+          "color": "#4A90D9"
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "kKMyre1vuIxSPNb3yao3W": {
+        "id": "kKMyre1vuIxSPNb3yao3W",
+        "tableId": "ROF3KtgKZBBK5hTL1Tv3x",
+        "name": "id_departamento",
+        "comment": "Identificador único del registro de departamento.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "nZPjja7_hy72BrXJKZj3q": {
+        "id": "nZPjja7_hy72BrXJKZj3q",
+        "tableId": "ROF3KtgKZBBK5hTL1Tv3x",
+        "name": "nombre",
+        "comment": "Nombre del departamento.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "xkjrpBysfWEFteRhlN6pv": {
+        "id": "xkjrpBysfWEFteRhlN6pv",
+        "tableId": "ROF3KtgKZBBK5hTL1Tv3x",
+        "name": "codigo_ubigeo",
+        "comment": "Código UBIGEO del departamento según el INEI.",
+        "dataType": "VARCHAR(2)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "ULw2hJhhF1HoVgMRMXsJg": {
+        "id": "ULw2hJhhF1HoVgMRMXsJg",
+        "tableId": "H0glwl5WASYGzwCDQGWn8",
+        "name": "id_provincia",
+        "comment": "Identificador único del registro de provincia.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "mq3lq1Ys9DE8fYoQmG48W": {
+        "id": "mq3lq1Ys9DE8fYoQmG48W",
+        "tableId": "H0glwl5WASYGzwCDQGWn8",
+        "name": "id_departamento",
+        "comment": "Departamento al que pertenece la provincia.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "wGbZu34prTJqlqRfDyiZD": {
+        "id": "wGbZu34prTJqlqRfDyiZD",
+        "tableId": "H0glwl5WASYGzwCDQGWn8",
+        "name": "nombre",
+        "comment": "Nombre de la provincia.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "wkALaldboBXiwN72NYSi_": {
+        "id": "wkALaldboBXiwN72NYSi_",
+        "tableId": "H0glwl5WASYGzwCDQGWn8",
+        "name": "codigo_ubigeo",
+        "comment": "Código UBIGEO de la provincia.",
+        "dataType": "VARCHAR(4)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "5rodni0aIWied0lmg5wA5": {
+        "id": "5rodni0aIWied0lmg5wA5",
+        "tableId": "PMjZ3qnJ0tj_675eCMZts",
+        "name": "id_distrito",
+        "comment": "Identificador único del registro de distrito.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "86viea66tYT9SQQryl7rc": {
+        "id": "86viea66tYT9SQQryl7rc",
+        "tableId": "PMjZ3qnJ0tj_675eCMZts",
+        "name": "id_provincia",
+        "comment": "Provincia a la que pertenece el distrito.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Mm7RKNMbPCXyDqCZsUgBl": {
+        "id": "Mm7RKNMbPCXyDqCZsUgBl",
+        "tableId": "PMjZ3qnJ0tj_675eCMZts",
+        "name": "nombre",
+        "comment": "Nombre del distrito.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "j2FPLPYs8b5PAitTgTwt0": {
+        "id": "j2FPLPYs8b5PAitTgTwt0",
+        "tableId": "PMjZ3qnJ0tj_675eCMZts",
+        "name": "codigo_ubigeo",
+        "comment": "Código UBIGEO del distrito.",
+        "dataType": "VARCHAR(6)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "foY0MdkDiierw_1nemMFu": {
+        "id": "foY0MdkDiierw_1nemMFu",
+        "tableId": "PMjZ3qnJ0tj_675eCMZts",
+        "name": "altitud_msnm",
+        "comment": "Altitud promedio del distrito en metros sobre el nivel del mar; influye en el rendimiento de los motores.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "TeALr_t7A3VpNYD5Lbxgq": {
+        "id": "TeALr_t7A3VpNYD5Lbxgq",
+        "tableId": "DHwdYiyZc7RPrjputYpU4",
+        "name": "id_tipo_empresa",
+        "comment": "Identificador único del registro de tipo empresa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "O3791IimelWr8K03bFg5S": {
+        "id": "O3791IimelWr8K03bFg5S",
+        "tableId": "DHwdYiyZc7RPrjputYpU4",
+        "name": "nombre",
+        "comment": "Nombre del tipo de empresa.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "yOCem5sV9sSOM_gZqLOMG": {
+        "id": "yOCem5sV9sSOM_gZqLOMG",
+        "tableId": "DHwdYiyZc7RPrjputYpU4",
+        "name": "descripcion",
+        "comment": "Descripción detallada.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Vses4hV8Kohbvl9gQUPx2": {
+        "id": "Vses4hV8Kohbvl9gQUPx2",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "id_empresa",
+        "comment": "Identificador único del registro de empresa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Vmv8XbIEFWyti93mfsJ4K": {
+        "id": "Vmv8XbIEFWyti93mfsJ4K",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "id_tipo_empresa",
+        "comment": "Segmento al que pertenece la empresa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "5owR817Sp-XmKZIPlWKTP": {
+        "id": "5owR817Sp-XmKZIPlWKTP",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "id_distrito",
+        "comment": "Distrito donde se ubica la sede principal.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "zaLOq2NJhH8HSbPuiTZUB": {
+        "id": "zaLOq2NJhH8HSbPuiTZUB",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "ruc",
+        "comment": "Registro Único de Contribuyentes de la empresa.",
+        "dataType": "VARCHAR(11)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "2Y0vmThtTi4frtnqgZY-w": {
+        "id": "2Y0vmThtTi4frtnqgZY-w",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "razon_social",
+        "comment": "Razón social registrada en SUNAT.",
+        "dataType": "VARCHAR(150)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Gxwt13bMsl7qKGwq9M4Ns": {
+        "id": "Gxwt13bMsl7qKGwq9M4Ns",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "direccion",
+        "comment": "Dirección de la sede principal.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Ix9fORlkfqY9mg6h5vyBV": {
+        "id": "Ix9fORlkfqY9mg6h5vyBV",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "telefono",
+        "comment": "Teléfono de contacto.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "2cLKHayB6XYwCwemzPNR6": {
+        "id": "2cLKHayB6XYwCwemzPNR6",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "correo",
+        "comment": "Correo electrónico corporativo.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "wUhzeY1x1-uf1cUqezXLa": {
+        "id": "wUhzeY1x1-uf1cUqezXLa",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "fecha_registro",
+        "comment": "Fecha en que la empresa se registró en el sistema.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "2148IdfA3RUuzdOMCXC2-": {
+        "id": "2148IdfA3RUuzdOMCXC2-",
+        "tableId": "dS0ifxrlAum7zFXTQDu7F",
+        "name": "estado",
+        "comment": "Estado del registro (activa, inactiva).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "BkXLF2cdV7u5t2_j3pXLM": {
+        "id": "BkXLF2cdV7u5t2_j3pXLM",
+        "tableId": "_WHobE2afeZsc42AYBUJ6",
+        "name": "id_rol",
+        "comment": "Identificador único del registro de rol.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 89,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Ls6xjidfksYFDfaqiHi7J": {
+        "id": "Ls6xjidfksYFDfaqiHi7J",
+        "tableId": "_WHobE2afeZsc42AYBUJ6",
+        "name": "nombre",
+        "comment": "Nombre del rol.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 89,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "5L-kcN94QD9J71ozZScaf": {
+        "id": "5L-kcN94QD9J71ozZScaf",
+        "tableId": "_WHobE2afeZsc42AYBUJ6",
+        "name": "descripcion",
+        "comment": "Permisos y responsabilidades del rol.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 89,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "X2KN8vfeeSg9ozKaYNZg5": {
+        "id": "X2KN8vfeeSg9ozKaYNZg5",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "id_usuario",
+        "comment": "Identificador único del registro de usuario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "tr0IaIb1SxDfnF4tF2Vbg": {
+        "id": "tr0IaIb1SxDfnF4tF2Vbg",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "id_empresa",
+        "comment": "Empresa a la que pertenece el usuario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "CFe7gqTpMTR9C_hXXnTKx": {
+        "id": "CFe7gqTpMTR9C_hXXnTKx",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "id_rol",
+        "comment": "Rol asignado al usuario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "CVwqp2lyzFeqJtMOlVxbz": {
+        "id": "CVwqp2lyzFeqJtMOlVxbz",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "nombres",
+        "comment": "Nombres del usuario.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_ZGgwIF1TZKXMPEK43fWM": {
+        "id": "_ZGgwIF1TZKXMPEK43fWM",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "apellidos",
+        "comment": "Apellidos del usuario.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "6ws4UZOjkoOZVsU9QIRAL": {
+        "id": "6ws4UZOjkoOZVsU9QIRAL",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "dni",
+        "comment": "Documento Nacional de Identidad.",
+        "dataType": "VARCHAR(8)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "GvcA2ShzcyWDXq7TkStU8": {
+        "id": "GvcA2ShzcyWDXq7TkStU8",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "correo",
+        "comment": "Correo electrónico usado para iniciar sesión.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "rGPrMBcQUp5cTOK66UVyT": {
+        "id": "rGPrMBcQUp5cTOK66UVyT",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "contrasena_hash",
+        "comment": "Contraseña cifrada del usuario.",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "poFMbASkCjOtc1JRbvV2c": {
+        "id": "poFMbASkCjOtc1JRbvV2c",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "cargo",
+        "comment": "Cargo que ocupa en la empresa.",
+        "dataType": "VARCHAR(80)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_Ryasoqb_n8jKOVzAxe1m": {
+        "id": "_Ryasoqb_n8jKOVzAxe1m",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "telefono",
+        "comment": "Teléfono de contacto.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "mzsAwLCwuo4DFv3DVhovc": {
+        "id": "mzsAwLCwuo4DFv3DVhovc",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "fecha_registro",
+        "comment": "Fecha de creación de la cuenta.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "L4uJ2SfzLDge967P6UQQH": {
+        "id": "L4uJ2SfzLDge967P6UQQH",
+        "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+        "name": "estado",
+        "comment": "Estado del registro (activo, bloqueado).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 118,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "OQ6mABFF9vA8kAnRLnKeu": {
+        "id": "OQ6mABFF9vA8kAnRLnKeu",
+        "tableId": "Cx6K9KRSC-8hz86LW0Cce",
+        "name": "id_tipo_maquinaria",
+        "comment": "Identificador único del registro de tipo maquinaria.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 175,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "1irK0MfiLzNDl_3onKAzU": {
+        "id": "1irK0MfiLzNDl_3onKAzU",
+        "tableId": "Cx6K9KRSC-8hz86LW0Cce",
+        "name": "nombre",
+        "comment": "Nombre del tipo de maquinaria.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 175,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "hdBq86Ou-8H4MYq3OATx7": {
+        "id": "hdBq86Ou-8H4MYq3OATx7",
+        "tableId": "Cx6K9KRSC-8hz86LW0Cce",
+        "name": "descripcion",
+        "comment": "Función que cumple en la secuencia de trabajo.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 175,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "EZsMORpOAXRPWKE33y8Zw": {
+        "id": "EZsMORpOAXRPWKE33y8Zw",
+        "tableId": "gD5qLmLMr4KNm3JXdoaGe",
+        "name": "id_fabricante",
+        "comment": "Identificador único del registro de fabricante.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "3Y_894-fZFlfix3kzJb_2": {
+        "id": "3Y_894-fZFlfix3kzJb_2",
+        "tableId": "gD5qLmLMr4KNm3JXdoaGe",
+        "name": "nombre",
+        "comment": "Nombre de la marca.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "ixc6dbo9cDlaVB3QJcTea": {
+        "id": "ixc6dbo9cDlaVB3QJcTea",
+        "tableId": "gD5qLmLMr4KNm3JXdoaGe",
+        "name": "pais_origen",
+        "comment": "País de origen del fabricante.",
+        "dataType": "VARCHAR(60)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Q1zE5ZVWpTrNSBT3GaH5A": {
+        "id": "Q1zE5ZVWpTrNSBT3GaH5A",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "id_modelo_maquinaria",
+        "comment": "Identificador único del registro de modelo maquinaria.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "4TySXI-oMu-paJgktyius": {
+        "id": "4TySXI-oMu-paJgktyius",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "id_fabricante",
+        "comment": "Marca que fabrica el modelo.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "H1Ac-DE-MzQawPQ8SN4m4": {
+        "id": "H1Ac-DE-MzQawPQ8SN4m4",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "id_tipo_maquinaria",
+        "comment": "Tipo de equipo del modelo.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Pvybnsn9sAAa6QHtvELJ3": {
+        "id": "Pvybnsn9sAAa6QHtvELJ3",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "nombre_modelo",
+        "comment": "Denominación comercial del modelo (por ejemplo, 320 GC).",
+        "dataType": "VARCHAR(60)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "YDpDd0ROe71wl7DRL7Xgx": {
+        "id": "YDpDd0ROe71wl7DRL7Xgx",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "peso_operativo_t",
+        "comment": "Peso operativo en toneladas.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "YxDsOdbK7aZkzThrWfvxL": {
+        "id": "YxDsOdbK7aZkzThrWfvxL",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "potencia_hp",
+        "comment": "Potencia neta del motor en caballos de fuerza.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "HQgbRjky8nM8rvi3NBgjm": {
+        "id": "HQgbRjky8nM8rvi3NBgjm",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "capacidad_cucharon_m3",
+        "comment": "Capacidad del cucharón o lampón en metros cúbicos.",
+        "dataType": "DECIMAL(6,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "0sKCd8MLblljgDi7PFchq": {
+        "id": "0sKCd8MLblljgDi7PFchq",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "capacidad_carga_t",
+        "comment": "Capacidad de carga útil en toneladas.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "he6wkaXwuI0R0cEMnzyZv": {
+        "id": "he6wkaXwuI0R0cEMnzyZv",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "consumo_combustible_gal_h",
+        "comment": "Consumo promedio de combustible en galones por hora.",
+        "dataType": "DECIMAL(6,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 190,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "S_EOAGtj73kV-MLxlxKTl": {
+        "id": "S_EOAGtj73kV-MLxlxKTl",
+        "tableId": "TyIpRUh_xFNy97ANh98hU",
+        "name": "id_tipo_terreno",
+        "comment": "Identificador único del registro de tipo terreno.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "iTaWmQ4cRjxJWuOCou3lk": {
+        "id": "iTaWmQ4cRjxJWuOCou3lk",
+        "tableId": "TyIpRUh_xFNy97ANh98hU",
+        "name": "nombre",
+        "comment": "Nombre del tipo de terreno.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "rzQ1X-vdH0qcHvkxYd6BU": {
+        "id": "rzQ1X-vdH0qcHvkxYd6BU",
+        "tableId": "TyIpRUh_xFNy97ANh98hU",
+        "name": "descripcion",
+        "comment": "Descripción detallada.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Ovr3HHzflwTm_CUj7B5HZ": {
+        "id": "Ovr3HHzflwTm_CUj7B5HZ",
+        "tableId": "TyIpRUh_xFNy97ANh98hU",
+        "name": "factor_dificultad",
+        "comment": "Factor que reduce el rendimiento teórico del equipo (0 a 1).",
+        "dataType": "DECIMAL(4,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "SwfQ_nnMSH8v6r_2_ryVY": {
+        "id": "SwfQ_nnMSH8v6r_2_ryVY",
+        "tableId": "0FGOYYlU1leXoSdo5XR7u",
+        "name": "id_modelo_maquinaria",
+        "comment": "Modelo de maquinaria.",
+        "dataType": "INT",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "tEI-x_FKF1sN3-deaDUef": {
+        "id": "tEI-x_FKF1sN3-deaDUef",
+        "tableId": "0FGOYYlU1leXoSdo5XR7u",
+        "name": "id_tipo_terreno",
+        "comment": "Tipo de terreno.",
+        "dataType": "INT",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "b4TmC8uMNBG26QQn1Up3_": {
+        "id": "b4TmC8uMNBG26QQn1Up3_",
+        "tableId": "0FGOYYlU1leXoSdo5XR7u",
+        "name": "rendimiento_m3_h",
+        "comment": "Rendimiento estimado en metros cúbicos por hora.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "TBENQczvoEYJWDo3COU0G": {
+        "id": "TBENQczvoEYJWDo3COU0G",
+        "tableId": "0FGOYYlU1leXoSdo5XR7u",
+        "name": "es_recomendado",
+        "comment": "Indica si el fabricante recomienda el modelo para ese terreno.",
+        "dataType": "BIT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_olEREITiQgAKoJoq6JYO": {
+        "id": "_olEREITiQgAKoJoq6JYO",
+        "tableId": "EuxXgGyeSPCfETINlkTk7",
+        "name": "id_tipo_proyecto",
+        "comment": "Identificador único del registro de tipo proyecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "VgXyusQ7Wyvs3SUidP_om": {
+        "id": "VgXyusQ7Wyvs3SUidP_om",
+        "tableId": "EuxXgGyeSPCfETINlkTk7",
+        "name": "nombre",
+        "comment": "Nombre del tipo de proyecto.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "lgLUECFQoak_1vX_vqk7_": {
+        "id": "lgLUECFQoak_1vX_vqk7_",
+        "tableId": "EuxXgGyeSPCfETINlkTk7",
+        "name": "descripcion",
+        "comment": "Descripción detallada.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "OkN3jnAK58XxbdkghF2-e": {
+        "id": "OkN3jnAK58XxbdkghF2-e",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "id_proyecto",
+        "comment": "Identificador único del registro de proyecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Q4ya6gg1h3EHcm6xmyJPP": {
+        "id": "Q4ya6gg1h3EHcm6xmyJPP",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "id_empresa",
+        "comment": "Empresa responsable del proyecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "2QMKHlrp-iyLNRC1A6jA7": {
+        "id": "2QMKHlrp-iyLNRC1A6jA7",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "id_tipo_proyecto",
+        "comment": "Tipo de proyecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "HuDY-sc-___nIOE5HfDi7": {
+        "id": "HuDY-sc-___nIOE5HfDi7",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "id_distrito",
+        "comment": "Distrito donde se ejecuta el proyecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "2OnwWTQ0dvs2P_UsdbKBT": {
+        "id": "2OnwWTQ0dvs2P_UsdbKBT",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "id_usuario",
+        "comment": "Usuario responsable (jefe de proyecto).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "KoA7juBHFcOkiMSRzW6Xc": {
+        "id": "KoA7juBHFcOkiMSRzW6Xc",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "nombre",
+        "comment": "Nombre del proyecto.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "rJ3WYloovPcrfO4zMZPYU": {
+        "id": "rJ3WYloovPcrfO4zMZPYU",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "descripcion",
+        "comment": "Descripción detallada.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "UiRz1ZpjXGGYm7AKi4XjU": {
+        "id": "UiRz1ZpjXGGYm7AKi4XjU",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "fecha_inicio",
+        "comment": "Fecha de inicio prevista.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "fgT--W9AZbcePqpELfBEY": {
+        "id": "fgT--W9AZbcePqpELfBEY",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "fecha_fin_estimada",
+        "comment": "Fecha estimada de término.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "lZ0XIQJFPiUcHXZjBwXbg": {
+        "id": "lZ0XIQJFPiUcHXZjBwXbg",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "presupuesto",
+        "comment": "Presupuesto del proyecto en soles.",
+        "dataType": "DECIMAL(14,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "smxehHUkkjlj4gvMUfCem": {
+        "id": "smxehHUkkjlj4gvMUfCem",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "estado",
+        "comment": "Estado del registro (planificación, en ejecución, finalizado).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "UcwhZEPYz-USqcvepC34d": {
+        "id": "UcwhZEPYz-USqcvepC34d",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "id_actividad_proyecto",
+        "comment": "Identificador único del registro de actividad proyecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_Ej0X64tOUsuai-iK-RoG": {
+        "id": "_Ej0X64tOUsuai-iK-RoG",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "id_proyecto",
+        "comment": "Proyecto al que pertenece la actividad.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "DR4E1zd00QtOFlvL69asg": {
+        "id": "DR4E1zd00QtOFlvL69asg",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "id_tipo_terreno",
+        "comment": "Tipo de terreno predominante.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "0T7eJYVkCoY8N_v6i9kBG": {
+        "id": "0T7eJYVkCoY8N_v6i9kBG",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "nombre",
+        "comment": "Nombre de la actividad (corte, carguío, acarreo, nivelación).",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "wz9t2aW4_bGmezYvU-tUh": {
+        "id": "wz9t2aW4_bGmezYvU-tUh",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "volumen_material_m3",
+        "comment": "Volumen total de material a mover.",
+        "dataType": "DECIMAL(12,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "tSqujJDsx6T4qyMIgGDbE": {
+        "id": "tSqujJDsx6T4qyMIgGDbE",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "distancia_acarreo_km",
+        "comment": "Distancia de transporte del material.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "2T2wwXLEbof2fC9s_Zl_U": {
+        "id": "2T2wwXLEbof2fC9s_Zl_U",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "pendiente_porcentaje",
+        "comment": "Pendiente promedio del terreno.",
+        "dataType": "DECIMAL(5,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "8fAQ3nU-LZCgq2gIzmKr7": {
+        "id": "8fAQ3nU-LZCgq2gIzmKr7",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "ancho_via_m",
+        "comment": "Ancho de la vía o frente de trabajo en metros.",
+        "dataType": "DECIMAL(6,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "V_VEspVbAahv44OQcfNWh": {
+        "id": "V_VEspVbAahv44OQcfNWh",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "plazo_dias",
+        "comment": "Plazo para completar la actividad.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "QdGEFVB_TDA-onosdBGti": {
+        "id": "QdGEFVB_TDA-onosdBGti",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "horas_operacion_dia",
+        "comment": "Horas de operación previstas por día.",
+        "dataType": "DECIMAL(4,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "kfNpaXoOLcmRSm9Nj7mId": {
+        "id": "kfNpaXoOLcmRSm9Nj7mId",
+        "tableId": "NkDFO412EiWQbH0gyOFbF",
+        "name": "id_criterio_evaluacion",
+        "comment": "Identificador único del registro de criterio evaluacion.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "kVug0Si07Y6FCQSixluxl": {
+        "id": "kVug0Si07Y6FCQSixluxl",
+        "tableId": "NkDFO412EiWQbH0gyOFbF",
+        "name": "nombre",
+        "comment": "Nombre del criterio.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "EObWfvKnbJriAv1snBHnr": {
+        "id": "EObWfvKnbJriAv1snBHnr",
+        "tableId": "NkDFO412EiWQbH0gyOFbF",
+        "name": "descripcion",
+        "comment": "Descripción detallada.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "FNur13Fky91LsfoWKYtIA": {
+        "id": "FNur13Fky91LsfoWKYtIA",
+        "tableId": "NkDFO412EiWQbH0gyOFbF",
+        "name": "unidad_medida",
+        "comment": "Unidad del criterio.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "bLySmJUiMoDRH5iHNOyBd": {
+        "id": "bLySmJUiMoDRH5iHNOyBd",
+        "tableId": "NkDFO412EiWQbH0gyOFbF",
+        "name": "sentido",
+        "comment": "Indica si el criterio se maximiza o se minimiza.",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "UpVLcCewEkDSQO6jRxxJC": {
+        "id": "UpVLcCewEkDSQO6jRxxJC",
+        "tableId": "iI23wDNs5sDixb3EXtEoh",
+        "name": "id_evaluacion",
+        "comment": "Identificador único del registro de evaluacion.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "CPhwMAb21vLYvIFSeFE0D": {
+        "id": "CPhwMAb21vLYvIFSeFE0D",
+        "tableId": "iI23wDNs5sDixb3EXtEoh",
+        "name": "id_actividad_proyecto",
+        "comment": "Actividad evaluada.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "4KFxZM-BDbhD7_V3O2_mx": {
+        "id": "4KFxZM-BDbhD7_V3O2_mx",
+        "tableId": "iI23wDNs5sDixb3EXtEoh",
+        "name": "id_usuario",
+        "comment": "Usuario que realiza la evaluación.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "sqB5h_1lAoaYhxTQwWtN3": {
+        "id": "sqB5h_1lAoaYhxTQwWtN3",
+        "tableId": "iI23wDNs5sDixb3EXtEoh",
+        "name": "fecha_evaluacion",
+        "comment": "Fecha y hora de la evaluación.",
+        "dataType": "DATETIME",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "FShnm-Tsk6prJ-Hg7-r6H": {
+        "id": "FShnm-Tsk6prJ-Hg7-r6H",
+        "tableId": "iI23wDNs5sDixb3EXtEoh",
+        "name": "observacion",
+        "comment": "Comentarios del usuario.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "sqCvxZppQp9c0oX_bkL7I": {
+        "id": "sqCvxZppQp9c0oX_bkL7I",
+        "tableId": "iI23wDNs5sDixb3EXtEoh",
+        "name": "estado",
+        "comment": "Estado del registro (borrador, completada, aprobada).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "mP8Iw8OJn0d45JrEPqNlu": {
+        "id": "mP8Iw8OJn0d45JrEPqNlu",
+        "tableId": "atPBgbqxK28B5ZVPTqomj",
+        "name": "id_evaluacion",
+        "comment": "Evaluación.",
+        "dataType": "INT",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "bRAoS_L6t1Q0OtxnDlkeG": {
+        "id": "bRAoS_L6t1Q0OtxnDlkeG",
+        "tableId": "atPBgbqxK28B5ZVPTqomj",
+        "name": "id_criterio_evaluacion",
+        "comment": "Criterio considerado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "xStSZvYRY2brpuamQXmQW": {
+        "id": "xStSZvYRY2brpuamQXmQW",
+        "tableId": "atPBgbqxK28B5ZVPTqomj",
+        "name": "peso",
+        "comment": "Peso porcentual del criterio (la suma por evaluación es 100).",
+        "dataType": "DECIMAL(5,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 168,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "-jeBscoAanMYnVCr-936C": {
+        "id": "-jeBscoAanMYnVCr-936C",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "id_resultado_evaluacion",
+        "comment": "Identificador único del registro de resultado evaluacion.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "GGfsrM4qJ2qCD9uGPDc7X": {
+        "id": "GGfsrM4qJ2qCD9uGPDc7X",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "id_evaluacion",
+        "comment": "Evaluación a la que pertenece el resultado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "JexCoNY-g4bCYfvEBSCBh": {
+        "id": "JexCoNY-g4bCYfvEBSCBh",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "id_modelo_maquinaria",
+        "comment": "Modelo evaluado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "V-94gd-tfgTAqEyEjONEo": {
+        "id": "V-94gd-tfgTAqEyEjONEo",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "puntaje_total",
+        "comment": "Puntaje ponderado obtenido.",
+        "dataType": "DECIMAL(6,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "1j_vYatWsfN-PFeKR2w9e": {
+        "id": "1j_vYatWsfN-PFeKR2w9e",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "posicion_ranking",
+        "comment": "Posición del modelo en el ranking.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "WAWfHb8eCyn2rSTbRlhUa": {
+        "id": "WAWfHb8eCyn2rSTbRlhUa",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "productividad_estimada_m3_h",
+        "comment": "Productividad estimada en las condiciones de la actividad.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "V_rIM9ccFap6jURrY4abj": {
+        "id": "V_rIM9ccFap6jURrY4abj",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "costo_estimado_hora",
+        "comment": "Costo estimado de operación por hora.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "XZPd8KCiNCs3epgbGbW-k": {
+        "id": "XZPd8KCiNCs3epgbGbW-k",
+        "tableId": "-kcIJDTmLx20TLoOmSC7g",
+        "name": "es_seleccionado",
+        "comment": "Indica si el usuario eligió este modelo.",
+        "dataType": "BIT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 204,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "xvQOzCr6SfSgxVkHaPUTW": {
+        "id": "xvQOzCr6SfSgxVkHaPUTW",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "id_maquinaria",
+        "comment": "Identificador único del registro de maquinaria.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Qf3Mz6cady745dYtepx-o": {
+        "id": "Qf3Mz6cady745dYtepx-o",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "id_modelo_maquinaria",
+        "comment": "Modelo de la unidad.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_clz-PPa5-EjhKuMHWiRe": {
+        "id": "_clz-PPa5-EjhKuMHWiRe",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "id_empresa",
+        "comment": "Empresa propietaria.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "5_YN-ehmtG8l9x7aEUN0z": {
+        "id": "5_YN-ehmtG8l9x7aEUN0z",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "numero_serie",
+        "comment": "Número de serie del fabricante.",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "p6Ixuwgg8PMBzPOqxbVEF": {
+        "id": "p6Ixuwgg8PMBzPOqxbVEF",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "placa",
+        "comment": "Placa de rodaje, si corresponde.",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 4,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "8UEBXXxxY-ONsTcK-S-0M": {
+        "id": "8UEBXXxxY-ONsTcK-S-0M",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "anio_fabricacion",
+        "comment": "Año de fabricación de la unidad.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "EyCNm3daHHtgWYSu2wxn1": {
+        "id": "EyCNm3daHHtgWYSu2wxn1",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "horometro_actual",
+        "comment": "Horas de uso acumuladas.",
+        "dataType": "DECIMAL(10,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "pe9Gwcivnrofaco9hh2md": {
+        "id": "pe9Gwcivnrofaco9hh2md",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "fecha_adquisicion",
+        "comment": "Fecha de compra de la unidad.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "xHpz8LwEG3-EAj8kZ69Lx": {
+        "id": "xHpz8LwEG3-EAj8kZ69Lx",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "disponible_alquiler",
+        "comment": "Indica si se ofrece en alquiler.",
+        "dataType": "BIT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "WfJq-zeOt8cZ9Go6pCOp3": {
+        "id": "WfJq-zeOt8cZ9Go6pCOp3",
+        "tableId": "dJcUE1fH79sI9j6aTxVD6",
+        "name": "estado",
+        "comment": "Estado del registro (operativa, en mantenimiento, de baja).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 154,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "vyKuyfU_qqhtRnFFQx-QD": {
+        "id": "vyKuyfU_qqhtRnFFQx-QD",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "id_tarifa_alquiler",
+        "comment": "Identificador único del registro de tarifa alquiler.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "hoWGJ1QxLEaanDDfmuFWj": {
+        "id": "hoWGJ1QxLEaanDDfmuFWj",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "id_maquinaria",
+        "comment": "Unidad a la que se aplica la tarifa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "OyqRpTL5O2lZiRkuFNJME": {
+        "id": "OyqRpTL5O2lZiRkuFNJME",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "modalidad",
+        "comment": "Modalidad de cobro (hora, día, mes).",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "yX8fDi8XqtI4mqAnONrcX": {
+        "id": "yX8fDi8XqtI4mqAnONrcX",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "monto",
+        "comment": "Precio en soles por unidad de la modalidad.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "jG_wipuFpd2K9OXlCL0Y1": {
+        "id": "jG_wipuFpd2K9OXlCL0Y1",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "incluye_operador",
+        "comment": "Indica si el precio incluye operador.",
+        "dataType": "BIT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "bjzV7pdFfeFmUllEkZ8ho": {
+        "id": "bjzV7pdFfeFmUllEkZ8ho",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "incluye_combustible",
+        "comment": "Indica si el precio incluye combustible.",
+        "dataType": "BIT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "nCpczN2XjKJPiCWI0_r4r": {
+        "id": "nCpczN2XjKJPiCWI0_r4r",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "fecha_inicio_vigencia",
+        "comment": "Inicio de vigencia.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "tDr5hclPpi3UOJJrVrNhz": {
+        "id": "tDr5hclPpi3UOJJrVrNhz",
+        "tableId": "HxT1OmlhxZBeTbceDPEOr",
+        "name": "fecha_fin_vigencia",
+        "comment": "Fin de vigencia.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "uDN7mQyhrFTcJW21W9OAk": {
+        "id": "uDN7mQyhrFTcJW21W9OAk",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "id_mantenimiento",
+        "comment": "Identificador único del registro de mantenimiento.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "KVgaFVZngThEwM3Olidmb": {
+        "id": "KVgaFVZngThEwM3Olidmb",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "id_maquinaria",
+        "comment": "Unidad intervenida.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "NhNQw0hvLnB8XSP39as_g": {
+        "id": "NhNQw0hvLnB8XSP39as_g",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "fecha_mantenimiento",
+        "comment": "Fecha de la intervención.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "GNu2vzwnff4fA-IicR4RA": {
+        "id": "GNu2vzwnff4fA-IicR4RA",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "horometro",
+        "comment": "Lectura del horómetro al momento del mantenimiento.",
+        "dataType": "DECIMAL(10,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "A0zjjk1TjNAVfWY2CaCYL": {
+        "id": "A0zjjk1TjNAVfWY2CaCYL",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "descripcion",
+        "comment": "Trabajos realizados.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "7HdytFqbfjuqDjbkk0LnP": {
+        "id": "7HdytFqbfjuqDjbkk0LnP",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "costo",
+        "comment": "Costo total en soles.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "iAUtnWRTqkNsu-LQ0sqQv": {
+        "id": "iAUtnWRTqkNsu-LQ0sqQv",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "id_operador",
+        "comment": "Identificador único del registro de operador.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "0NwOZQA9692tUiaLQW5n8": {
+        "id": "0NwOZQA9692tUiaLQW5n8",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "id_empresa",
+        "comment": "Empresa empleadora.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Qx6V4kgD1K-jFDcsNTaGi": {
+        "id": "Qx6V4kgD1K-jFDcsNTaGi",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "nombres",
+        "comment": "Nombres del operador.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "tUkzfFXhgcYlw1-wooKZT": {
+        "id": "tUkzfFXhgcYlw1-wooKZT",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "apellidos",
+        "comment": "Apellidos del operador.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "vA7oXkyW_jcbPzlDd5Ug6": {
+        "id": "vA7oXkyW_jcbPzlDd5Ug6",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "dni",
+        "comment": "Documento Nacional de Identidad.",
+        "dataType": "VARCHAR(8)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "1XhPegFZYrBKQCF04UAyk": {
+        "id": "1XhPegFZYrBKQCF04UAyk",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "telefono",
+        "comment": "Teléfono de contacto.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "-QMobfcF_a3UQx5UMud3k": {
+        "id": "-QMobfcF_a3UQx5UMud3k",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "licencia_numero",
+        "comment": "Número de la licencia de conducir del operador.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "W7AIimMGUkfcCAIHkeV1I": {
+        "id": "W7AIimMGUkfcCAIHkeV1I",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "fecha_ingreso",
+        "comment": "Fecha de ingreso a la empresa.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "kI4bE7-AGdL_IwPm_ehD3": {
+        "id": "kI4bE7-AGdL_IwPm_ehD3",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "estado",
+        "comment": "Estado del registro (activo, inactivo).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 132,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Lj2bfFbH0xp8BymZnax3P": {
+        "id": "Lj2bfFbH0xp8BymZnax3P",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "id_cotizacion",
+        "comment": "Identificador único del registro de cotizacion.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "zBAYmZ31rz_MG66LJ-mE2": {
+        "id": "zBAYmZ31rz_MG66LJ-mE2",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "id_proyecto",
+        "comment": "Proyecto para el que se cotiza.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "yhtRBtvuebwGtJGCmq9bo": {
+        "id": "yhtRBtvuebwGtJGCmq9bo",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "id_empresa_alquiler",
+        "comment": "Empresa de alquiler que emite la cotización. La empresa cliente se obtiene a través del proyecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "wDF7JpLiWYkI03vJRJgMe": {
+        "id": "wDF7JpLiWYkI03vJRJgMe",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "id_usuario",
+        "comment": "Usuario que solicita la cotización.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "QqHMGXdajDEg1X5Or7Spv": {
+        "id": "QqHMGXdajDEg1X5Or7Spv",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "fecha_cotizacion",
+        "comment": "Fecha de emisión.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "r5AS8Fr7vz3Xz9gYTZdMs": {
+        "id": "r5AS8Fr7vz3Xz9gYTZdMs",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "validez_dias",
+        "comment": "Días de validez de la cotización.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "-HqYmSX5CKeZIAAO-EWUw": {
+        "id": "-HqYmSX5CKeZIAAO-EWUw",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "estado",
+        "comment": "Estado del registro (pendiente, aceptada, rechazada).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 125,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "c1jNMOKJyi1yllDLSrCDe": {
+        "id": "c1jNMOKJyi1yllDLSrCDe",
+        "tableId": "uLQA7-pXkd7PKkihdSmOk",
+        "name": "id_detalle_cotizacion",
+        "comment": "Identificador único del registro de detalle cotizacion.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Og6_RT7FGC7BVr1eo81tv": {
+        "id": "Og6_RT7FGC7BVr1eo81tv",
+        "tableId": "uLQA7-pXkd7PKkihdSmOk",
+        "name": "id_cotizacion",
+        "comment": "Cotización a la que pertenece.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "051EB2cPxSZkv4-ZD1Vlr": {
+        "id": "051EB2cPxSZkv4-ZD1Vlr",
+        "tableId": "uLQA7-pXkd7PKkihdSmOk",
+        "name": "id_tarifa_alquiler",
+        "comment": "Tarifa aplicada.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "vODOyJlEYuO25gkdDa935": {
+        "id": "vODOyJlEYuO25gkdDa935",
+        "tableId": "uLQA7-pXkd7PKkihdSmOk",
+        "name": "cantidad_estimada",
+        "comment": "Cantidad estimada según la modalidad de la tarifa (horas, días o meses).",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 161,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "qFQyqVhgXqMTURhpSpuQ7": {
+        "id": "qFQyqVhgXqMTURhpSpuQ7",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "id_asignacion_maquinaria",
+        "comment": "Identificador único del registro de asignacion maquinaria.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 89,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "45BBnqtnLVJoegn-KId8d": {
+        "id": "45BBnqtnLVJoegn-KId8d",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "id_proyecto",
+        "comment": "Proyecto de destino.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 89,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "oHNSCKDc-QWSt6MjQxE8x": {
+        "id": "oHNSCKDc-QWSt6MjQxE8x",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "id_maquinaria",
+        "comment": "Unidad asignada.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 89,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "xE-VzKwSA_zpILtX5hk65": {
+        "id": "xE-VzKwSA_zpILtX5hk65",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "id_operador",
+        "comment": "Operador asignado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 89,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "dkk-XR1G5dMVyPZ0u_9j_": {
+        "id": "dkk-XR1G5dMVyPZ0u_9j_",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "fecha_inicio",
+        "comment": "Inicio de la asignación.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 89,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "OF7mz-18d22MjFCSIo8OE": {
+        "id": "OF7mz-18d22MjFCSIo8OE",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "fecha_fin",
+        "comment": "Fin de la asignación.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 89,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "440omxTNIbyEsxFx7cl8K": {
+        "id": "440omxTNIbyEsxFx7cl8K",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "tipo_tenencia",
+        "comment": "PROPIA si la unidad es de la misma empresa del proyecto; ALQUILADA si proviene de una cotización aceptada.",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 89,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "R82UKfuwNiFMaoYH11ex0": {
+        "id": "R82UKfuwNiFMaoYH11ex0",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "id_parte_diario",
+        "comment": "Identificador único del registro de parte diario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "EKICqTXiJqihwzgl8sSiE": {
+        "id": "EKICqTXiJqihwzgl8sSiE",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "id_asignacion_maquinaria",
+        "comment": "Asignación a la que corresponde el parte.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "t9EVerOBqg7JfTiFiR56H": {
+        "id": "t9EVerOBqg7JfTiFiR56H",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "id_usuario",
+        "comment": "Supervisor que valida el parte.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "A7WMLefdDa6QGKOuIxn8d": {
+        "id": "A7WMLefdDa6QGKOuIxn8d",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "fecha_parte",
+        "comment": "Fecha del parte diario.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "jwUX28PGs3HFDgN_VGzly": {
+        "id": "jwUX28PGs3HFDgN_VGzly",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "horometro_inicio",
+        "comment": "Lectura inicial del horómetro.",
+        "dataType": "DECIMAL(10,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "mlJgYzhQy9JI3mtAdhFtD": {
+        "id": "mlJgYzhQy9JI3mtAdhFtD",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "horometro_fin",
+        "comment": "Lectura final del horómetro.",
+        "dataType": "DECIMAL(10,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "_X4yb5mF1HBYm89cuv_yl": {
+        "id": "_X4yb5mF1HBYm89cuv_yl",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "horas_inactivas",
+        "comment": "Horas detenidas.",
+        "dataType": "DECIMAL(4,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "LrO5nFvbDBZ0z4QRg21BR": {
+        "id": "LrO5nFvbDBZ0z4QRg21BR",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "volumen_movido_m3",
+        "comment": "Volumen de material movido en el día.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Ir3Megv6u9hhuiMSar5Id": {
+        "id": "Ir3Megv6u9hhuiMSar5Id",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "observaciones",
+        "comment": "Comentarios del operador o supervisor.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 182,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "rZw6thdcQj7ftqP0UyNQO": {
+        "id": "rZw6thdcQj7ftqP0UyNQO",
+        "tableId": "EzmrynPHUcpcS96Ii8_T4",
+        "name": "id_incidencia",
+        "comment": "Identificador único del registro de incidencia.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "c2x1eBQ_kbeSILVOy8YOb": {
+        "id": "c2x1eBQ_kbeSILVOy8YOb",
+        "tableId": "EzmrynPHUcpcS96Ii8_T4",
+        "name": "id_parte_diario",
+        "comment": "Parte diario en que ocurrió.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "TPmayPCJg2YI89o1ztffE": {
+        "id": "TPmayPCJg2YI89o1ztffE",
+        "tableId": "EzmrynPHUcpcS96Ii8_T4",
+        "name": "descripcion",
+        "comment": "Detalle de lo ocurrido.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "qtVYQccu_u1dZww9khIL6": {
+        "id": "qtVYQccu_u1dZww9khIL6",
+        "tableId": "EzmrynPHUcpcS96Ii8_T4",
+        "name": "horas_perdidas",
+        "comment": "Horas de operación perdidas.",
+        "dataType": "DECIMAL(4,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "W5Fq7XSMLJiim6DqjYYVI": {
+        "id": "W5Fq7XSMLJiim6DqjYYVI",
+        "tableId": "EzmrynPHUcpcS96Ii8_T4",
+        "name": "costo_estimado",
+        "comment": "Sobrecosto estimado en soles.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 139,
+          "widthComment": 60,
+          "widthDataType": 103,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "YYZYn9ZhyiA4uoRgnatmU": {
+        "id": "YYZYn9ZhyiA4uoRgnatmU",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "origen_material",
+        "comment": "Punto de origen del material, por ejemplo la cantera de préstamo o el frente de corte.",
+        "dataType": "VARCHAR(150)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "djAWtGSU8po_799NksnRH": {
+        "id": "djAWtGSU8po_799NksnRH",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "destino_material",
+        "comment": "Punto de destino del material, por ejemplo el botadero autorizado o la zona de relleno.",
+        "dataType": "VARCHAR(150)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 128,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "9ucAUsdMlHUvTCQCyEZDz": {
+        "id": "9ucAUsdMlHUvTCQCyEZDz",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "es_zona_remota",
+        "comment": "Indica si el proyecto está en una zona alejada de centros urbanos, lo que encarece el transporte de equipos.",
+        "dataType": "BIT",
+        "default": "0",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 112,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "-TddJ8HyS5SUkCnD8zRA9": {
+        "id": "-TddJ8HyS5SUkCnD8zRA9",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "restriccion_acceso",
+        "comment": "Restricciones de ingreso al sitio (puerto, planta, refinería, mina, horario permitido).",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 144,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "a9SkpXz9w3QlY7Zkuvqdt": {
+        "id": "a9SkpXz9w3QlY7Zkuvqdt",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "permite_combustible_obra",
+        "comment": "Indica si se permite almacenar combustible dentro de la obra.",
+        "dataType": "BIT",
+        "default": "1",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 192,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "7s8Stqcbnr3yBdGBLEPH1": {
+        "id": "7s8Stqcbnr3yBdGBLEPH1",
+        "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+        "name": "antiguedad_max_equipo_anios",
+        "comment": "Antigüedad máxima de los equipos que exige el cliente o el sitio.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 216,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "qhT61qtc4xatws8phP9nh": {
+        "id": "qhT61qtc4xatws8phP9nh",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "altitud_referencia_msnm",
+        "comment": "Altitud hasta la cual el motor entrega su potencia nominal según el fabricante.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 184,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "FyJfm5di4PzJ59FHz5r1p": {
+        "id": "FyJfm5di4PzJ59FHz5r1p",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "perdida_potencia_pct_1000m",
+        "comment": "Porcentaje de potencia que pierde el motor por cada 1000 m sobre la altitud de referencia.",
+        "dataType": "DECIMAL(5,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 208,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "Y4OjE2jBMptUsGr7CmY_u": {
+        "id": "Y4OjE2jBMptUsGr7CmY_u",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "intervalo_mantenimiento_h",
+        "comment": "Horas de operación entre mantenimientos preventivos recomendadas por el fabricante.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 200,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "Cu3ZR1zTOlUcR64cXQLio": {
+        "id": "Cu3ZR1zTOlUcR64cXQLio",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "horas_paralizacion",
+        "comment": "Horas que el equipo estuvo fuera de servicio por la intervención; sirve para calcular la disponibilidad mecánica.",
+        "dataType": "DECIMAL(6,1)",
+        "default": "0",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 144,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "DnkHIfxIq2HZt-PlJhx2j": {
+        "id": "DnkHIfxIq2HZt-PlJhx2j",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "proximo_horometro",
+        "comment": "Lectura de horómetro en la que corresponde el siguiente mantenimiento preventivo.",
+        "dataType": "DECIMAL(10,1)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 136,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "IclHkCiHp6bR1IqfEouHg": {
+        "id": "IclHkCiHp6bR1IqfEouHg",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "anios_experiencia",
+        "comment": "Años de experiencia del operador en maquinaria pesada.",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 136,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "xzNNAL5wIScGebcy8F5n3": {
+        "id": "xzNNAL5wIScGebcy8F5n3",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "fecha_inicio_tentativa",
+        "comment": "Fecha tentativa de inicio del alquiler.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 176,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "-YNBDRzrZSgqbjG3uhkWK": {
+        "id": "-YNBDRzrZSgqbjG3uhkWK",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "duracion_dias",
+        "comment": "Duración estimada del alquiler en días.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 104,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "FLf6xuI5aHUQPFeNBTxaQ": {
+        "id": "FLf6xuI5aHUQPFeNBTxaQ",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "condicion_pago",
+        "comment": "Frecuencia de pago acordada: SEMANAL, QUINCENAL o MENSUAL.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 112,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "Wk8JzFalHlsZfYcMMDktX": {
+        "id": "Wk8JzFalHlsZfYcMMDktX",
+        "tableId": "nJILro8KQjXvKeMgTs91Z",
+        "name": "condiciones",
+        "comment": "Responsabilidades del cliente y de la empresa de alquiler.",
+        "dataType": "VARCHAR(1000)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 88,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "P-tKsf2rcDkdfrUnW5gcF": {
+        "id": "P-tKsf2rcDkdfrUnW5gcF",
+        "tableId": "uLQA7-pXkd7PKkihdSmOk",
+        "name": "horas_minimas",
+        "comment": "Horas mínimas que se facturan aunque el equipo trabaje menos.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 104,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "_Ha6ili8GjHEAD6-Wj9Kf": {
+        "id": "_Ha6ili8GjHEAD6-Wj9Kf",
+        "tableId": "uLQA7-pXkd7PKkihdSmOk",
+        "name": "costo_flete",
+        "comment": "Costo de transporte (movilización y desmovilización) del equipo hasta la obra.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "0",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 88,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "h-JUqBlIFXZ53Ncqe28_a": {
+        "id": "h-JUqBlIFXZ53Ncqe28_a",
+        "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "id_documento_maquinaria",
+        "comment": "Identificador único del documento del unidad de maquinaria.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 184,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "jY75FnCttn6kfaqDeMqG3": {
+        "id": "jY75FnCttn6kfaqDeMqG3",
+        "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "id_maquinaria",
+        "comment": "Unidad de maquinaria al que pertenece el documento.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 104,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "hcy-1kGD2VD-eR1UYzaLi": {
+        "id": "hcy-1kGD2VD-eR1UYzaLi",
+        "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "numero_documento",
+        "comment": "Número o código del documento.",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 128,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "A-zNyD7CHLn-xC_1hsYgB": {
+        "id": "A-zNyD7CHLn-xC_1hsYgB",
+        "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "entidad_emisora",
+        "comment": "Entidad o aseguradora que emite el documento.",
+        "dataType": "VARCHAR(150)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "ds1ghxY5OokvQyx7eNWVQ": {
+        "id": "ds1ghxY5OokvQyx7eNWVQ",
+        "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "fecha_emision",
+        "comment": "Fecha de emisión del documento.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 104,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "4vnakJkS1pAWTN3lg8zV5": {
+        "id": "4vnakJkS1pAWTN3lg8zV5",
+        "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "fecha_vencimiento",
+        "comment": "Fecha de vencimiento; permite generar alertas.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 136,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "C3J27XDCG2LmlZGEONYlg": {
+        "id": "C3J27XDCG2LmlZGEONYlg",
+        "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+        "name": "tipo_combustible",
+        "comment": "Combustible que utiliza el equipo (DIESEL, GASOLINA o ELECTRICO).",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 128,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791433299718,
+          "createAt": 1791433299718
+        }
+      },
+      "CtjfIZ4SOcMz9CPVNPkNa": {
+        "id": "CtjfIZ4SOcMz9CPVNPkNa",
+        "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+        "name": "tipo_actividad",
+        "comment": "Tipo de trabajo del frente: CORTE, EXCAVACION, RELLENO, DEMOLICION, CARGUIO o ACARREO.",
+        "dataType": "VARCHAR(30)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 112,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791433299718,
+          "createAt": 1791433299718
+        }
+      },
+      "1Hedcm4pMbXDuCL1mHoOs": {
+        "id": "1Hedcm4pMbXDuCL1mHoOs",
+        "tableId": "ROT9adjwvmGws6cVWVPlx",
+        "name": "tipo_mantenimiento",
+        "comment": "Tipo de mantenimiento: PREVENTIVO o CORRECTIVO.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 144,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791433299718,
+          "createAt": 1791433299718
+        }
+      },
+      "FaQfDPrAJ71fTquWoGsbe": {
+        "id": "FaQfDPrAJ71fTquWoGsbe",
+        "tableId": "EzmrynPHUcpcS96Ii8_T4",
+        "name": "tipo_incidencia",
+        "comment": "Tipo de evento: falla mecánica, falta de documentos, clima, bloqueo de vía, etc.",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791433299718,
+          "createAt": 1791433299718
+        }
+      },
+      "KXgzg2sye9b2Rann76dEy": {
+        "id": "KXgzg2sye9b2Rann76dEy",
+        "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+        "name": "tipo_documento",
+        "comment": "Tipo de documento: SOAT, certificado de inspección, tarjeta de propiedad o seguro.",
+        "dataType": "VARCHAR(30)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 112,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791433299718,
+          "createAt": 1791433299718
+        }
+      },
+      "TzAeKOmXRrvftva9AW7hi": {
+        "id": "TzAeKOmXRrvftva9AW7hi",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "combustible_galones",
+        "comment": "Galones de combustible cargados al equipo en la jornada.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 152,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791433299718,
+          "createAt": 1791433299718
+        }
+      },
+      "pTgadDZFlRJmCGmUXiAPy": {
+        "id": "pTgadDZFlRJmCGmUXiAPy",
+        "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+        "name": "precio_galon",
+        "comment": "Precio por galón del combustible cargado.",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 96,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791433299718,
+          "createAt": 1791433299718
+        }
+      },
+      "cQJsin3nZ4rZM19u8Xl9Z": {
+        "id": "cQJsin3nZ4rZM19u8Xl9Z",
+        "tableId": "Jt_u7QjAJzruH-japrJ1z",
+        "name": "licencia_categoria",
+        "comment": "Categoría de la licencia (por ejemplo, A-IIb o A-IIIc).",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 126,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "QztW6A8oW9t65HvpxeNHV": {
+        "id": "QztW6A8oW9t65HvpxeNHV",
+        "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+        "name": "id_detalle_cotizacion",
+        "comment": "Línea de cotización aceptada que origina el alquiler; nulo si la tenencia es PROPIA.",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 147,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "4vfKijidjNqRcjqZRR0dN": {
+        "id": "4vfKijidjNqRcjqZRR0dN",
+        "tableId": "3lA-efb5-URj5RG54TlUm",
+        "name": "id_historial_tarifa",
+        "comment": "Identificador único del cambio registrado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 133,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "AcgUrox4WebNIbGlrdGMT": {
+        "id": "AcgUrox4WebNIbGlrdGMT",
+        "tableId": "3lA-efb5-URj5RG54TlUm",
+        "name": "id_tarifa_alquiler",
+        "comment": "Tarifa que fue modificada.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 126,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "U6ueWXVKvlJOX9gx1z_Z8": {
+        "id": "U6ueWXVKvlJOX9gx1z_Z8",
+        "tableId": "3lA-efb5-URj5RG54TlUm",
+        "name": "monto_anterior",
+        "comment": "Monto antes del cambio.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 98,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "nqsPm54xIX2cXGioo-0gh": {
+        "id": "nqsPm54xIX2cXGioo-0gh",
+        "tableId": "3lA-efb5-URj5RG54TlUm",
+        "name": "monto_nuevo",
+        "comment": "Monto después del cambio.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "xFtFLs3pnVIK_o6josq4j": {
+        "id": "xFtFLs3pnVIK_o6josq4j",
+        "tableId": "3lA-efb5-URj5RG54TlUm",
+        "name": "fecha_cambio",
+        "comment": "Fecha y hora del cambio.",
+        "dataType": "DATETIME",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 84,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "WJBZfnWT3M4APpaEOKG_V": {
+        "id": "WJBZfnWT3M4APpaEOKG_V",
+        "tableId": "3lA-efb5-URj5RG54TlUm",
+        "name": "usuario_bd",
+        "comment": "Usuario de base de datos que hizo el cambio.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 96,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      }
+    },
+    "relationshipEntities": {
+      "h4gUbNh0t0OHw6HkftyL9": {
+        "id": "h4gUbNh0t0OHw6HkftyL9",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "ROF3KtgKZBBK5hTL1Tv3x",
+          "columnIds": [
+            "kKMyre1vuIxSPNb3yao3W"
+          ],
+          "x": 480,
+          "y": 772,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "H0glwl5WASYGzwCDQGWn8",
+          "columnIds": [
+            "mq3lq1Ys9DE8fYoQmG48W"
+          ],
+          "x": 566,
+          "y": 772,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "8GyBNlVk-vsqeCjzKu5Kc": {
+        "id": "8GyBNlVk-vsqeCjzKu5Kc",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "H0glwl5WASYGzwCDQGWn8",
+          "columnIds": [
+            "ULw2hJhhF1HoVgMRMXsJg"
+          ],
+          "x": 930,
+          "y": 772,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "PMjZ3qnJ0tj_675eCMZts",
+          "columnIds": [
+            "86viea66tYT9SQQryl7rc"
+          ],
+          "x": 1052,
+          "y": 772,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "GIpSaCeFiW2zNLHlUtQtk": {
+        "id": "GIpSaCeFiW2zNLHlUtQtk",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "DHwdYiyZc7RPrjputYpU4",
+          "columnIds": [
+            "TeALr_t7A3VpNYD5Lbxgq"
+          ],
+          "x": 1409,
+          "y": 573,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "dS0ifxrlAum7zFXTQDu7F",
+          "columnIds": [
+            "Vmv8XbIEFWyti93mfsJ4K"
+          ],
+          "x": 1548,
+          "y": 700,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "UasmtALBNiFrIaAqTS590": {
+        "id": "UasmtALBNiFrIaAqTS590",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "PMjZ3qnJ0tj_675eCMZts",
+          "columnIds": [
+            "5rodni0aIWied0lmg5wA5"
+          ],
+          "x": 1401,
+          "y": 772,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "dS0ifxrlAum7zFXTQDu7F",
+          "columnIds": [
+            "5owR817Sp-XmKZIPlWKTP"
+          ],
+          "x": 1548,
+          "y": 700,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "RVZdtAcaACGNVmv5B8HrC": {
+        "id": "RVZdtAcaACGNVmv5B8HrC",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dS0ifxrlAum7zFXTQDu7F",
+          "columnIds": [
+            "Vses4hV8Kohbvl9gQUPx2"
+          ],
+          "x": 1919,
+          "y": 700,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+          "columnIds": [
+            "tr0IaIb1SxDfnF4tF2Vbg"
+          ],
+          "x": 2066,
+          "y": 585,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Ox6BhwG21O9b5TYnJaEIF": {
+        "id": "Ox6BhwG21O9b5TYnJaEIF",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "_WHobE2afeZsc42AYBUJ6",
+          "columnIds": [
+            "BkXLF2cdV7u5t2_j3pXLM"
+          ],
+          "x": 1901,
+          "y": 429,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+          "columnIds": [
+            "CFe7gqTpMTR9C_hXXnTKx"
+          ],
+          "x": 2066,
+          "y": 585,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Plj0rjuIPl4gUhFUYy-_z": {
+        "id": "Plj0rjuIPl4gUhFUYy-_z",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "gD5qLmLMr4KNm3JXdoaGe",
+          "columnIds": [
+            "EZsMORpOAXRPWKE33y8Zw"
+          ],
+          "x": 1908,
+          "y": 3567,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+          "columnIds": [
+            "4TySXI-oMu-paJgktyius"
+          ],
+          "x": 2030,
+          "y": 3567,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "osMzhyPz-ebCGh_Ov2hw_": {
+        "id": "osMzhyPz-ebCGh_Ov2hw_",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "Cx6K9KRSC-8hz86LW0Cce",
+          "columnIds": [
+            "OQ6mABFF9vA8kAnRLnKeu"
+          ],
+          "x": 1944,
+          "y": 3221,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+          "columnIds": [
+            "H1Ac-DE-MzQawPQ8SN4m4"
+          ],
+          "x": 2030,
+          "y": 3567,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "WAkn0x0vIrtox6Hg30aVh": {
+        "id": "WAkn0x0vIrtox6Hg30aVh",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+          "columnIds": [
+            "Q1zE5ZVWpTrNSBT3GaH5A"
+          ],
+          "x": 2466,
+          "y": 3567,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "0FGOYYlU1leXoSdo5XR7u",
+          "columnIds": [
+            "SwfQ_nnMSH8v6r_2_ryVY"
+          ],
+          "x": 2574,
+          "y": 3171,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "d5ZW-TpnO0xInZSIV74NT": {
+        "id": "d5ZW-TpnO0xInZSIV74NT",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "TyIpRUh_xFNy97ANh98hU",
+          "columnIds": [
+            "S_EOAGtj73kV-MLxlxKTl"
+          ],
+          "x": 2437,
+          "y": 3073,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "0FGOYYlU1leXoSdo5XR7u",
+          "columnIds": [
+            "tEI-x_FKF1sN3-deaDUef"
+          ],
+          "x": 2574,
+          "y": 3171,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "y-BEaXF9rEzGr-JdbJDRg": {
+        "id": "y-BEaXF9rEzGr-JdbJDRg",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dS0ifxrlAum7zFXTQDu7F",
+          "columnIds": [
+            "Vses4hV8Kohbvl9gQUPx2"
+          ],
+          "x": 1919,
+          "y": 700,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+          "columnIds": [
+            "Q4ya6gg1h3EHcm6xmyJPP"
+          ],
+          "x": 2578,
+          "y": 2284,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "cxB9xYTAg1JjuY2stfMAF": {
+        "id": "cxB9xYTAg1JjuY2stfMAF",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "EuxXgGyeSPCfETINlkTk7",
+          "columnIds": [
+            "_olEREITiQgAKoJoq6JYO"
+          ],
+          "x": 2433,
+          "y": 2188,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+          "columnIds": [
+            "2QMKHlrp-iyLNRC1A6jA7"
+          ],
+          "x": 2578,
+          "y": 2284,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "rTI6_TRRzjnVatAnkNjEw": {
+        "id": "rTI6_TRRzjnVatAnkNjEw",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "PMjZ3qnJ0tj_675eCMZts",
+          "columnIds": [
+            "5rodni0aIWied0lmg5wA5"
+          ],
+          "x": 1401,
+          "y": 772,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+          "columnIds": [
+            "HuDY-sc-___nIOE5HfDi7"
+          ],
+          "x": 2578,
+          "y": 2284,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "36ME-74babNP6BAlWMolt": {
+        "id": "36ME-74babNP6BAlWMolt",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+          "columnIds": [
+            "X2KN8vfeeSg9ozKaYNZg5"
+          ],
+          "x": 2430,
+          "y": 585,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+          "columnIds": [
+            "2OnwWTQ0dvs2P_UsdbKBT"
+          ],
+          "x": 2578,
+          "y": 2284,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "8QNxmfFK2u7iuRu7wVQ0o": {
+        "id": "8QNxmfFK2u7iuRu7wVQ0o",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+          "columnIds": [
+            "OkN3jnAK58XxbdkghF2-e"
+          ],
+          "x": 2970,
+          "y": 2284,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+          "columnIds": [
+            "_Ej0X64tOUsuai-iK-RoG"
+          ],
+          "x": 3081,
+          "y": 2543,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "hBaBLnKjtW8BLs9RWZHoW": {
+        "id": "hBaBLnKjtW8BLs9RWZHoW",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "TyIpRUh_xFNy97ANh98hU",
+          "columnIds": [
+            "S_EOAGtj73kV-MLxlxKTl"
+          ],
+          "x": 2437,
+          "y": 3073,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+          "columnIds": [
+            "DR4E1zd00QtOFlvL69asg"
+          ],
+          "x": 3081,
+          "y": 2543,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "PXRjL7MVTvn06OJCdDUCm": {
+        "id": "PXRjL7MVTvn06OJCdDUCm",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "NezpM2tjcPbTZbTMlJZ-5",
+          "columnIds": [
+            "UcwhZEPYz-USqcvepC34d"
+          ],
+          "x": 3495,
+          "y": 2543,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "iI23wDNs5sDixb3EXtEoh",
+          "columnIds": [
+            "CPhwMAb21vLYvIFSeFE0D"
+          ],
+          "x": 3584,
+          "y": 2543,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "QTSVrW5VRGStmKp9sXZw8": {
+        "id": "QTSVrW5VRGStmKp9sXZw8",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+          "columnIds": [
+            "X2KN8vfeeSg9ozKaYNZg5"
+          ],
+          "x": 2430,
+          "y": 585,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "iI23wDNs5sDixb3EXtEoh",
+          "columnIds": [
+            "4KFxZM-BDbhD7_V3O2_mx"
+          ],
+          "x": 3584,
+          "y": 2543,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Tu-HRp1ptZE0sTmG7S5kS": {
+        "id": "Tu-HRp1ptZE0sTmG7S5kS",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "iI23wDNs5sDixb3EXtEoh",
+          "columnIds": [
+            "UpVLcCewEkDSQO6jRxxJC"
+          ],
+          "x": 3991,
+          "y": 2543,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "atPBgbqxK28B5ZVPTqomj",
+          "columnIds": [
+            "mP8Iw8OJn0d45JrEPqNlu"
+          ],
+          "x": 4102,
+          "y": 2418,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Wpes2YJtP7Fwb7LEvTw3R": {
+        "id": "Wpes2YJtP7Fwb7LEvTw3R",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "NkDFO412EiWQbH0gyOFbF",
+          "columnIds": [
+            "kfNpaXoOLcmRSm9Nj7mId"
+          ],
+          "x": 3995,
+          "y": 2308,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "atPBgbqxK28B5ZVPTqomj",
+          "columnIds": [
+            "bRAoS_L6t1Q0OtxnDlkeG"
+          ],
+          "x": 4102,
+          "y": 2418,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "pB37WjNi47tr1FZkH2C4T": {
+        "id": "pB37WjNi47tr1FZkH2C4T",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "iI23wDNs5sDixb3EXtEoh",
+          "columnIds": [
+            "UpVLcCewEkDSQO6jRxxJC"
+          ],
+          "x": 3991,
+          "y": 2543,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "-kcIJDTmLx20TLoOmSC7g",
+          "columnIds": [
+            "GGfsrM4qJ2qCD9uGPDc7X"
+          ],
+          "x": 4081,
+          "y": 2665,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "MWhsDAtnxmZX7znfNXXkZ": {
+        "id": "MWhsDAtnxmZX7znfNXXkZ",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+          "columnIds": [
+            "Q1zE5ZVWpTrNSBT3GaH5A"
+          ],
+          "x": 2466,
+          "y": 3567,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "-kcIJDTmLx20TLoOmSC7g",
+          "columnIds": [
+            "JexCoNY-g4bCYfvEBSCBh"
+          ],
+          "x": 4081,
+          "y": 2665,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "EqWbxTap2GyyPvfNZoeva": {
+        "id": "EqWbxTap2GyyPvfNZoeva",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "jkyKYKr9bHMgBt7C9dFKG",
+          "columnIds": [
+            "Q1zE5ZVWpTrNSBT3GaH5A"
+          ],
+          "x": 2466,
+          "y": 3567,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "dJcUE1fH79sI9j6aTxVD6",
+          "columnIds": [
+            "Qf3Mz6cady745dYtepx-o"
+          ],
+          "x": 2570,
+          "y": 1392,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "de07-sCAnCRS2c_W5Wuso": {
+        "id": "de07-sCAnCRS2c_W5Wuso",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dS0ifxrlAum7zFXTQDu7F",
+          "columnIds": [
+            "Vses4hV8Kohbvl9gQUPx2"
+          ],
+          "x": 1919,
+          "y": 700,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "dJcUE1fH79sI9j6aTxVD6",
+          "columnIds": [
+            "_clz-PPa5-EjhKuMHWiRe"
+          ],
+          "x": 2570,
+          "y": 1392,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "fAD-TNFxMcJjIoGF8RWJM": {
+        "id": "fAD-TNFxMcJjIoGF8RWJM",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dJcUE1fH79sI9j6aTxVD6",
+          "columnIds": [
+            "xvQOzCr6SfSgxVkHaPUTW"
+          ],
+          "x": 2977,
+          "y": 1392,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "HxT1OmlhxZBeTbceDPEOr",
+          "columnIds": [
+            "hoWGJ1QxLEaanDDfmuFWj"
+          ],
+          "x": 3081,
+          "y": 1352,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "N-5qzNwHnmyhxp1xmpZ-j": {
+        "id": "N-5qzNwHnmyhxp1xmpZ-j",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dJcUE1fH79sI9j6aTxVD6",
+          "columnIds": [
+            "xvQOzCr6SfSgxVkHaPUTW"
+          ],
+          "x": 2977,
+          "y": 1392,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "ROT9adjwvmGws6cVWVPlx",
+          "columnIds": [
+            "KVgaFVZngThEwM3Olidmb"
+          ],
+          "x": 3081,
+          "y": 1692,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "b1obI3bQR1u5nsbXGfozQ": {
+        "id": "b1obI3bQR1u5nsbXGfozQ",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dS0ifxrlAum7zFXTQDu7F",
+          "columnIds": [
+            "Vses4hV8Kohbvl9gQUPx2"
+          ],
+          "x": 1919,
+          "y": 700,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "Jt_u7QjAJzruH-japrJ1z",
+          "columnIds": [
+            "0NwOZQA9692tUiaLQW5n8"
+          ],
+          "x": 3599,
+          "y": 1069,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "wO-MuImSRQ60Dzk92loix": {
+        "id": "wO-MuImSRQ60Dzk92loix",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+          "columnIds": [
+            "OkN3jnAK58XxbdkghF2-e"
+          ],
+          "x": 2970,
+          "y": 2284,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "nJILro8KQjXvKeMgTs91Z",
+          "columnIds": [
+            "zBAYmZ31rz_MG66LJ-mE2"
+          ],
+          "x": 3099,
+          "y": 1012,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "6HGQSOX1Bi6SzDVKUAWLy": {
+        "id": "6HGQSOX1Bi6SzDVKUAWLy",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dS0ifxrlAum7zFXTQDu7F",
+          "columnIds": [
+            "Vses4hV8Kohbvl9gQUPx2"
+          ],
+          "x": 1919,
+          "y": 700,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "nJILro8KQjXvKeMgTs91Z",
+          "columnIds": [
+            "yhtRBtvuebwGtJGCmq9bo"
+          ],
+          "x": 3099,
+          "y": 1012,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "ODkwf47ozhPmyxcKDWUVh": {
+        "id": "ODkwf47ozhPmyxcKDWUVh",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+          "columnIds": [
+            "X2KN8vfeeSg9ozKaYNZg5"
+          ],
+          "x": 2430,
+          "y": 585,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "nJILro8KQjXvKeMgTs91Z",
+          "columnIds": [
+            "wDF7JpLiWYkI03vJRJgMe"
+          ],
+          "x": 3099,
+          "y": 1012,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "MnP9k02-kkPciTiLfzn-C": {
+        "id": "MnP9k02-kkPciTiLfzn-C",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "nJILro8KQjXvKeMgTs91Z",
+          "columnIds": [
+            "Lj2bfFbH0xp8BymZnax3P"
+          ],
+          "x": 3477,
+          "y": 1012,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "uLQA7-pXkd7PKkihdSmOk",
+          "columnIds": [
+            "Og6_RT7FGC7BVr1eo81tv"
+          ],
+          "x": 3581,
+          "y": 1352,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "h8yn0vbYvt_0m50bweKx4": {
+        "id": "h8yn0vbYvt_0m50bweKx4",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "HxT1OmlhxZBeTbceDPEOr",
+          "columnIds": [
+            "vyKuyfU_qqhtRnFFQx-QD"
+          ],
+          "x": 3495,
+          "y": 1352,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "uLQA7-pXkd7PKkihdSmOk",
+          "columnIds": [
+            "051EB2cPxSZkv4-ZD1Vlr"
+          ],
+          "x": 3581,
+          "y": 1352,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "THwrqhAyvojBaqPJfGgcS": {
+        "id": "THwrqhAyvojBaqPJfGgcS",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "_pCr0wVTZ82BvKAqk7Whg",
+          "columnIds": [
+            "OkN3jnAK58XxbdkghF2-e"
+          ],
+          "x": 2970,
+          "y": 2284,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+          "columnIds": [
+            "45BBnqtnLVJoegn-KId8d"
+          ],
+          "x": 4099,
+          "y": 1375,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "Ii9NwcJx0y5YjrnW_IlHr": {
+        "id": "Ii9NwcJx0y5YjrnW_IlHr",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dJcUE1fH79sI9j6aTxVD6",
+          "columnIds": [
+            "xvQOzCr6SfSgxVkHaPUTW"
+          ],
+          "x": 2977,
+          "y": 1392,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+          "columnIds": [
+            "oHNSCKDc-QWSt6MjQxE8x"
+          ],
+          "x": 4099,
+          "y": 1375,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "9q6TR5qez9WoqBj2a0L1X": {
+        "id": "9q6TR5qez9WoqBj2a0L1X",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "Jt_u7QjAJzruH-japrJ1z",
+          "columnIds": [
+            "iAUtnWRTqkNsu-LQ0sqQv"
+          ],
+          "x": 3977,
+          "y": 1069,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+          "columnIds": [
+            "xE-VzKwSA_zpILtX5hk65"
+          ],
+          "x": 4099,
+          "y": 1375,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "379aVwft2RYLt1zS70D7J": {
+        "id": "379aVwft2RYLt1zS70D7J",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+          "columnIds": [
+            "qFQyqVhgXqMTURhpSpuQ7"
+          ],
+          "x": 4520,
+          "y": 1375,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+          "columnIds": [
+            "EKICqTXiJqihwzgl8sSiE"
+          ],
+          "x": 4628,
+          "y": 1211,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "lBtxUtIb5sgxPrqwjgTYD": {
+        "id": "lBtxUtIb5sgxPrqwjgTYD",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "hA7hA1CHXL7dcw4e7B3Zq",
+          "columnIds": [
+            "X2KN8vfeeSg9ozKaYNZg5"
+          ],
+          "x": 2430,
+          "y": 585,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+          "columnIds": [
+            "t9EVerOBqg7JfTiFiR56H"
+          ],
+          "x": 4628,
+          "y": 1211,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "kJBe9GtFl_azKwsYR_PkR": {
+        "id": "kJBe9GtFl_azKwsYR_PkR",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "6oY6RRJOpZrKjr5zBCoVE",
+          "columnIds": [
+            "R82UKfuwNiFMaoYH11ex0"
+          ],
+          "x": 5063,
+          "y": 1211,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "EzmrynPHUcpcS96Ii8_T4",
+          "columnIds": [
+            "c2x1eBQ_kbeSILVOy8YOb"
+          ],
+          "x": 5192,
+          "y": 1100,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791425040431,
+          "createAt": 1791425040431
+        }
+      },
+      "fHOJMaidDn87XG3-q-xbM": {
+        "id": "fHOJMaidDn87XG3-q-xbM",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "dJcUE1fH79sI9j6aTxVD6",
+          "columnIds": [
+            "xvQOzCr6SfSgxVkHaPUTW"
+          ],
+          "x": 2870,
+          "y": 1282,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "2ryFlwRlOEVHzc0X0AWIR",
+          "columnIds": [
+            "jY75FnCttn6kfaqDeMqG3"
+          ],
+          "x": 3599,
+          "y": 1690,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1791430574148,
+          "createAt": 1791430574148
+        }
+      },
+      "HZE_SFj9H1eVH4LA_-tuy": {
+        "id": "HZE_SFj9H1eVH4LA_-tuy",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "uLQA7-pXkd7PKkihdSmOk",
+          "columnIds": [
+            "c1jNMOKJyi1yllDLSrCDe"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "Xw8-Lz7ZtbZwXeSKEhmAi",
+          "columnIds": [
+            "QztW6A8oW9t65HvpxeNHV"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      },
+      "pGTpAdbEwbcJ-WGk6CZ0T": {
+        "id": "pGTpAdbEwbcJ-WGk6CZ0T",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "HxT1OmlhxZBeTbceDPEOr",
+          "columnIds": [
+            "vyKuyfU_qqhtRnFFQx-QD"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "3lA-efb5-URj5RG54TlUm",
+          "columnIds": [
+            "AcgUrox4WebNIbGlrdGMT"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1795662477591,
+          "createAt": 1795662477591
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}

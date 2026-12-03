@@ -1,0 +1,202 @@
+{
+  "bsonType": "object",
+  "title": "Ficha técnica de un modelo de maquinaria",
+  "required": [
+    "_id",
+    "fabricante",
+    "tipo",
+    "nombre_modelo",
+    "combustible",
+    "especificaciones",
+    "rendimiento_terreno"
+  ],
+  "properties": {
+    "_id": {
+      "bsonType": "string",
+      "description": "Código del modelo: marca-modelo",
+      "pattern": "^[A-Z]{3}-[A-Z0-9]+$"
+    },
+    "id_modelo_sql": {
+      "bsonType": "int",
+      "minimum": 1,
+      "description": "Id del modelo en SQL Server"
+    },
+    "fabricante": {
+      "bsonType": "object",
+      "required": [
+        "nombre"
+      ],
+      "properties": {
+        "nombre": {
+          "bsonType": "string"
+        },
+        "pais": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "tipo": {
+      "enum": [
+        "EXCAVADORA",
+        "TRACTOR_ORUGAS",
+        "CARGADOR_FRONTAL",
+        "VOLQUETE",
+        "CAMION_MINERO",
+        "MOTONIVELADORA",
+        "RODILLO"
+      ],
+      "description": "Tipo de maquinaria"
+    },
+    "nombre_modelo": {
+      "bsonType": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "combustible": {
+      "enum": [
+        "DIESEL",
+        "GASOLINA",
+        "ELECTRICO"
+      ]
+    },
+    "especificaciones": {
+      "bsonType": "object",
+      "required": [
+        "peso_operativo_t",
+        "potencia_hp",
+        "consumo_gal_h"
+      ],
+      "description": "Campos comunes obligatorios; los demás dependen del tipo de equipo",
+      "properties": {
+        "peso_operativo_t": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0.5,
+          "maximum": 500
+        },
+        "potencia_hp": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 10,
+          "maximum": 5000
+        },
+        "consumo_gal_h": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "capacidad_cucharon_m3": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0.1,
+          "maximum": 50
+        },
+        "capacidad_carga_t": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 1,
+          "maximum": 400
+        },
+        "ancho_hoja_m": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 1,
+          "maximum": 10
+        },
+        "ancho_tambor_m": {
+          "bsonType": [
+            "double",
+            "int",
+            "decimal"
+          ],
+          "minimum": 0.5,
+          "maximum": 5
+        }
+      }
+    },
+    "altitud": {
+      "bsonType": "object",
+      "properties": {
+        "referencia_msnm": {
+          "bsonType": [
+            "int",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 6000
+        },
+        "perdida_pct_1000m": {
+          "bsonType": [
+            "double",
+            "int",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 30
+        }
+      }
+    },
+    "intervalo_mantenimiento_h": {
+      "bsonType": "int",
+      "minimum": 50,
+      "maximum": 5000
+    },
+    "rendimiento_terreno": {
+      "bsonType": "array",
+      "minItems": 1,
+      "items": {
+        "bsonType": "object",
+        "required": [
+          "terreno",
+          "rendimiento_m3_h",
+          "recomendado"
+        ],
+        "properties": {
+          "terreno": {
+            "enum": [
+              "ROCA_FRAGMENTADA",
+              "ROCA_SUELTA",
+              "MATERIAL_GRANULAR",
+              "ARCILLA",
+              "TIERRA_COMUN"
+            ]
+          },
+          "rendimiento_m3_h": {
+            "bsonType": [
+              "double",
+              "int",
+              "decimal"
+            ],
+            "minimum": 0.1,
+            "maximum": 2000
+          },
+          "recomendado": {
+            "bsonType": "bool"
+          }
+        }
+      }
+    },
+    "actualizado_en": {
+      "bsonType": "date"
+    }
+  }
+}
